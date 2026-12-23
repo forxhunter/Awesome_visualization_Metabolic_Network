@@ -7,61 +7,52 @@
    "file": "iECO111_1330_Canvas.json",
    "path": "iECO111_1330/iECO111_1330_Canvas.json",
    "reactions": 2760,
-   "nodes": 18694,
+   "nodes": 17541,
    "combined": true,
    "canvas": true
   },
   {
-   "name": "Carbohydrate metabolism: Alternate Carbon (Inosine; sugars and organic acids)",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_Inosine_suga_b85497.json",
-   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_Inosine_suga_b85497.json",
+   "name": "Amino acid metabolism: Arginine and Proline; Glycine and Serine; Threonine and Lysine",
+   "file": "Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_812d44.json",
+   "path": "iECO111_1330/Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_812d44.json",
    "reactions": 120,
-   "nodes": 703,
+   "nodes": 808,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids; Salicin 6-phosphate; +1); +1 more",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_ea55a0.json",
-   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_ea55a0.json",
+   "name": "Amino acid metabolism: Tyrosine, Tryptophan, and Phenylalanine; tRNA Charging; Methionine; Cysteine; +1 more",
+   "file": "Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_bd5a67.json",
+   "path": "iECO111_1330/Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_bd5a67.json",
    "reactions": 120,
-   "nodes": 851,
+   "nodes": 854,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids; Transport symport)",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_c780e2.json",
-   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_c780e2.json",
+   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids; +1)",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_e80dae.json",
+   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_e80dae.json",
    "reactions": 120,
-   "nodes": 839,
+   "nodes": 708,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (cofactors and vitamins)",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_63d23e.json",
-   "path": "iECO111_1330/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_63d23e.json",
+   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids; Salicin 6-phosphate; +1); Glyoxylate",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_8614fc.json",
+   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_8614fc.json",
    "reactions": 120,
-   "nodes": 890,
+   "nodes": 767,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Glycan metabolism: Lipopolysaccharide Biosynthesis / Recycling; Murein Recycling; +1 more",
-   "file": "Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_330d87.json",
-   "path": "iECO111_1330/Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_330d87.json",
+   "name": "Lipid metabolism: Glycerophospholipid (Glycerol; Glutathione); Other lipid",
+   "file": "Lipid_metabolism_Glycerophospholipid_Glycerol_Glutath_498000.json",
+   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_Glycerol_Glutath_498000.json",
    "reactions": 120,
-   "nodes": 864,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Glycerophospholipid (Cis-hexadec-9-enoyl; Palmitoyl-ACP; +2)",
-   "file": "Lipid_metabolism_Glycerophospholipid_Cis-hexadec-9-en_9a8c1b.json",
-   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_Cis-hexadec-9-en_9a8c1b.json",
-   "reactions": 120,
-   "nodes": 917,
+   "nodes": 847,
    "combined": false,
    "canvas": false
   },
@@ -70,16 +61,7 @@
    "file": "Nucleotide_metabolism_Nucleotide_Salvage_Pathway.json",
    "path": "iECO111_1330/Nucleotide_metabolism_Nucleotide_Salvage_Pathway.json",
    "reactions": 120,
-   "nodes": 1016,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; +1 more",
-   "file": "Transport_and_exchange_Biomass_and_exchange_1_more.json",
-   "path": "iECO111_1330/Transport_and_exchange_Biomass_and_exchange_1_more.json",
-   "reactions": 120,
-   "nodes": 995,
+   "nodes": 813,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +70,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Xanthosine.json",
    "path": "iECO111_1330/Transport_and_exchange_Extracellular_exchange_Xanthosine.json",
    "reactions": 120,
-   "nodes": 481,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +79,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "path": "iECO111_1330/Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "reactions": 120,
-   "nodes": 488,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -111,38 +93,38 @@
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids; +1)",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_e80dae.json",
-   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_e80dae.json",
+   "name": "Carbohydrate metabolism: Alternate Carbon (sugars and organic acids)",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_810384.json",
+   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_sugars_and_o_810384.json",
    "reactions": 119,
-   "nodes": 862,
+   "nodes": 749,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Glycan metabolism: Cell Envelope Biosynthesis; Other glycan",
-   "file": "Glycan_metabolism_Cell_Envelope_Biosynthesis_Other_glycan.json",
-   "path": "iECO111_1330/Glycan_metabolism_Cell_Envelope_Biosynthesis_Other_glycan.json",
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (cofactors and vitamins)",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_63d23e.json",
+   "path": "iECO111_1330/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_63d23e.json",
    "reactions": 119,
-   "nodes": 1141,
+   "nodes": 858,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Methionine; Tyrosine, Tryptophan, and Phenylalanine; tRNA Charging; +1 more",
-   "file": "Amino_acid_metabolism_Methionine_Tyrosine_Tryptophan_0632d2.json",
-   "path": "iECO111_1330/Amino_acid_metabolism_Methionine_Tyrosine_Tryptophan_0632d2.json",
+   "name": "Carbohydrate metabolism: Alternate Carbon (Inosine; sugars and organic acids; +1)",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_Inosine_suga_0e6170.json",
+   "path": "iECO111_1330/Carbohydrate_metabolism_Alternate_Carbon_Inosine_suga_0e6170.json",
    "reactions": 118,
-   "nodes": 922,
+   "nodes": 681,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport, Outer Membrane Porin; Extracellular exchange (UMP C9H11N2O9P); +3 more",
-   "file": "Transport_and_exchange_Transport_Outer_Membrane_Porin_3595a1.json",
-   "path": "iECO111_1330/Transport_and_exchange_Transport_Outer_Membrane_Porin_3595a1.json",
+   "name": "Lipid metabolism: Glycerophospholipid (Phospholipase phosphatidylethanolamine; +3)",
+   "file": "Lipid_metabolism_Glycerophospholipid_Phospholipase_ph_52911a.json",
+   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_Phospholipase_ph_52911a.json",
    "reactions": 118,
-   "nodes": 636,
+   "nodes": 858,
    "combined": false,
    "canvas": false
   },
@@ -150,35 +132,62 @@
    "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (Iii; cofactors and vitamins)",
    "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_360186.json",
    "path": "iECO111_1330/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_360186.json",
-   "reactions": 117,
-   "nodes": 774,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Glycerophospholipid (Glycerol; Glutathione); Other lipid",
-   "file": "Lipid_metabolism_Glycerophospholipid_Glycerol_Glutath_498000.json",
-   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_Glycerol_Glutath_498000.json",
-   "reactions": 117,
-   "nodes": 819,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Amino acid metabolism: Arginine and Proline; Glycine and Serine; Cysteine",
-   "file": "Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_19f41c.json",
-   "path": "iECO111_1330/Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_19f41c.json",
    "reactions": 116,
-   "nodes": 1072,
+   "nodes": 806,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Lipid metabolism: Glycerophospholipid (Tetradecanoyl-phosphate; Cis-octadec-11-enoyl; +2)",
-   "file": "Lipid_metabolism_Glycerophospholipid_Tetradecanoyl-ph_f0cb87.json",
-   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_Tetradecanoyl-ph_f0cb87.json",
-   "reactions": 112,
-   "nodes": 926,
+   "name": "Transport and exchange: Transport, Inner Membrane; Inorganic Ion Transport and Metabolism",
+   "file": "Transport_and_exchange_Transport_Inner_Membrane_Inorg_63bfea.json",
+   "path": "iECO111_1330/Transport_and_exchange_Transport_Inner_Membrane_Inorg_63bfea.json",
+   "reactions": 116,
+   "nodes": 743,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Transport, Outer Membrane Porin; Extracellular exchange (UMP C9H11N2O9P); +2 more",
+   "file": "Transport_and_exchange_Transport_Outer_Membrane_Porin_231567.json",
+   "path": "iECO111_1330/Transport_and_exchange_Transport_Outer_Membrane_Porin_231567.json",
+   "reactions": 116,
+   "nodes": 565,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Glycan metabolism: Lipopolysaccharide Biosynthesis / Recycling; Murein Recycling; +1 more",
+   "file": "Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_330d87.json",
+   "path": "iECO111_1330/Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_330d87.json",
+   "reactions": 115,
+   "nodes": 735,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Glycan metabolism: Cell Envelope Biosynthesis (UDP-N-acetyl-D-glucosamine; +1); Other glycan",
+   "file": "Glycan_metabolism_Cell_Envelope_Biosynthesis_UDP-N-ac_7dfe8a.json",
+   "path": "iECO111_1330/Glycan_metabolism_Cell_Envelope_Biosynthesis_UDP-N-ac_7dfe8a.json",
+   "reactions": 113,
+   "nodes": 830,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Glycerophospholipid (CDP-1,2-didodecanoylglycerol; +4)",
+   "file": "Lipid_metabolism_Glycerophospholipid_CDP-1_2-didodeca_f98911.json",
+   "path": "iECO111_1330/Lipid_metabolism_Glycerophospholipid_CDP-1_2-didodeca_f98911.json",
+   "reactions": 109,
+   "nodes": 849,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Transport",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Transport.json",
+   "path": "iECO111_1330/Transport_and_exchange_Biomass_and_exchange_Transport.json",
+   "reactions": 106,
+   "nodes": 998,
    "combined": false,
    "canvas": false
   },
@@ -186,17 +195,8 @@
    "name": "Carbohydrate metabolism: Glycolysis/Gluconeogenesis; Citric Acid Cycle; Pyruvate; Methylglyoxal; +3 more",
    "file": "Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Ci_57f0ca.json",
    "path": "iECO111_1330/Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Ci_57f0ca.json",
-   "reactions": 96,
-   "nodes": 956,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Inorganic Ion Transport and Metabolism; Transport; Exchange",
-   "file": "Transport_and_exchange_Inorganic_Ion_Transport_and_Me_66e149.json",
-   "path": "iECO111_1330/Transport_and_exchange_Inorganic_Ion_Transport_and_Me_66e149.json",
-   "reactions": 92,
-   "nodes": 560,
+   "reactions": 99,
+   "nodes": 687,
    "combined": false,
    "canvas": false
   },
@@ -204,26 +204,8 @@
    "name": "Energy metabolism",
    "file": "Energy_metabolism.json",
    "path": "iECO111_1330/Energy_metabolism.json",
-   "reactions": 73,
-   "nodes": 476,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Amino acid metabolism: Valine, Leucine, and Isoleucine; Alanine and Aspartate; +3 more",
-   "file": "Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_A_ab5302.json",
-   "path": "iECO111_1330/Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_A_ab5302.json",
-   "reactions": 71,
-   "nodes": 506,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (cofactors and vitamins); Folate",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_034c2e.json",
-   "path": "iECO111_1330/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_034c2e.json",
-   "reactions": 68,
-   "nodes": 540,
+   "reactions": 69,
+   "nodes": 468,
    "combined": false,
    "canvas": false
   },
@@ -232,7 +214,25 @@
    "file": "Lipid_metabolism_Membrane_Lipid.json",
    "path": "iECO111_1330/Lipid_metabolism_Membrane_Lipid.json",
    "reactions": 56,
-   "nodes": 372,
+   "nodes": 330,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (cofactors and vitamins); Folate",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_034c2e.json",
+   "path": "iECO111_1330/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_034c2e.json",
+   "reactions": 54,
+   "nodes": 363,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Valine, Leucine, and Isoleucine; 4 hydroxyphenylacetate catabolism; Histidine; +1 more",
+   "file": "Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_4_343f8c.json",
+   "path": "iECO111_1330/Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_4_343f8c.json",
+   "reactions": 53,
+   "nodes": 317,
    "combined": false,
    "canvas": false
   },
@@ -240,8 +240,8 @@
    "name": "Nucleotide metabolism: Purine and Pyrimidine Biosynthesis; Other nucleotide",
    "file": "Nucleotide_metabolism_Purine_and_Pyrimidine_Biosynthe_ff2c4f.json",
    "path": "iECO111_1330/Nucleotide_metabolism_Purine_and_Pyrimidine_Biosynthe_ff2c4f.json",
-   "reactions": 28,
-   "nodes": 203,
+   "reactions": 32,
+   "nodes": 223,
    "combined": false,
    "canvas": false
   },
@@ -250,7 +250,25 @@
    "file": "Xenobiotic_degradation.json",
    "path": "iECO111_1330/Xenobiotic_degradation.json",
    "reactions": 20,
-   "nodes": 135,
+   "nodes": 134,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Glycan metabolism: Murein Biosynthesis",
+   "file": "Glycan_metabolism_Murein_Biosynthesis.json",
+   "path": "iECO111_1330/Glycan_metabolism_Murein_Biosynthesis.json",
+   "reactions": 17,
+   "nodes": 109,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Exchange",
+   "file": "Transport_and_exchange_Exchange.json",
+   "path": "iECO111_1330/Transport_and_exchange_Exchange.json",
+   "reactions": 15,
+   "nodes": 85,
    "combined": false,
    "canvas": false
   }

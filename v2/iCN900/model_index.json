@@ -7,34 +7,16 @@
    "file": "iCN900_Canvas.json",
    "path": "iCN900/iCN900_Canvas.json",
    "reactions": 1229,
-   "nodes": 9062,
+   "nodes": 8149,
    "combined": true,
    "canvas": true
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; ATP-driven transport; PEP-dependent transporter; +1 more",
-   "file": "Transport_and_exchange_Biomass_and_exchange_ATP-drive_ab6b2d.json",
-   "path": "iCN900/Transport_and_exchange_Biomass_and_exchange_ATP-drive_ab6b2d.json",
-   "reactions": 120,
-   "nodes": 906,
-   "combined": false,
-   "canvas": false
   },
   {
    "name": "Transport and exchange: Extracellular exchange (Zinc)",
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "path": "iCN900/Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "reactions": 120,
-   "nodes": 492,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Secondary transporters; Transport of unknown mechanism; Acetoin transport; +3 more",
-   "file": "Transport_and_exchange_Secondary_transporters_Transpo_5adf61.json",
-   "path": "iCN900/Transport_and_exchange_Secondary_transporters_Transpo_5adf61.json",
-   "reactions": 119,
-   "nodes": 735,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +25,7 @@
    "file": "Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Fr_a1eb34.json",
    "path": "iCN900/Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Fr_a1eb34.json",
    "reactions": 118,
-   "nodes": 1259,
+   "nodes": 854,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +34,25 @@
    "file": "Cofactor_and_vitamin_metabolism_Vitamin_B12_and_proto_392b89.json",
    "path": "iCN900/Cofactor_and_vitamin_metabolism_Vitamin_B12_and_proto_392b89.json",
    "reactions": 117,
-   "nodes": 889,
+   "nodes": 850,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; ATP-driven transport; +3 more",
+   "file": "Transport_and_exchange_Biomass_and_exchange_ATP-drive_dd02c1.json",
+   "path": "iCN900/Transport_and_exchange_Biomass_and_exchange_ATP-drive_dd02c1.json",
+   "reactions": 117,
+   "nodes": 829,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Secondary transporters; Transport of unknown mechanism; Acetoin transport; +1 more",
+   "file": "Transport_and_exchange_Secondary_transporters_Transpo_e72752.json",
+   "path": "iCN900/Transport_and_exchange_Secondary_transporters_Transpo_e72752.json",
+   "reactions": 117,
+   "nodes": 773,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Amino_acid_metabolism_Cysteine_and_methionine_Alanine_964079.json",
    "path": "iCN900/Amino_acid_metabolism_Cysteine_and_methionine_Alanine_964079.json",
    "reactions": 116,
-   "nodes": 966,
+   "nodes": 813,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Lipid_metabolism.json",
    "path": "iCN900/Lipid_metabolism.json",
    "reactions": 116,
-   "nodes": 1521,
+   "nodes": 759,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +79,7 @@
    "file": "Amino_acid_metabolism_Aminoacyl-tRNA_biosynthesis_Arg_cad11b.json",
    "path": "iCN900/Amino_acid_metabolism_Aminoacyl-tRNA_biosynthesis_Arg_cad11b.json",
    "reactions": 114,
-   "nodes": 876,
+   "nodes": 815,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +88,7 @@
    "file": "Carbohydrate_metabolism_Pentose_phosphate_pathway_Ami_fedaa0.json",
    "path": "iCN900/Carbohydrate_metabolism_Pentose_phosphate_pathway_Ami_fedaa0.json",
    "reactions": 79,
-   "nodes": 682,
+   "nodes": 550,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +97,7 @@
    "file": "Nucleotide_metabolism_Pyrimidine.json",
    "path": "iCN900/Nucleotide_metabolism_Pyrimidine.json",
    "reactions": 63,
-   "nodes": 575,
+   "nodes": 475,
    "combined": false,
    "canvas": false
   },
@@ -106,7 +106,7 @@
    "file": "Nucleotide_metabolism_Purine.json",
    "path": "iCN900/Nucleotide_metabolism_Purine.json",
    "reactions": 60,
-   "nodes": 575,
+   "nodes": 410,
    "combined": false,
    "canvas": false
   },
@@ -114,8 +114,8 @@
    "name": "Cofactor and vitamin metabolism: Folate biosynthesis; Riboflavin; +1 more",
    "file": "Cofactor_and_vitamin_metabolism_Folate_biosynthesis_R_1fbe8a.json",
    "path": "iCN900/Cofactor_and_vitamin_metabolism_Folate_biosynthesis_R_1fbe8a.json",
-   "reactions": 28,
-   "nodes": 190,
+   "reactions": 27,
+   "nodes": 179,
    "combined": false,
    "canvas": false
   },
@@ -124,7 +124,16 @@
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "iCN900/Terpenoid_and_polyketide_metabolism.json",
    "reactions": 19,
-   "nodes": 144,
+   "nodes": 133,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass Equation; Channel-type facilitator; Diffusion",
+   "file": "Transport_and_exchange_Biomass_Equation_Channel-type_c1946b.json",
+   "path": "iCN900/Transport_and_exchange_Biomass_Equation_Channel-type_c1946b.json",
+   "reactions": 18,
+   "nodes": 192,
    "combined": false,
    "canvas": false
   },
@@ -133,16 +142,7 @@
    "file": "Energy_metabolism.json",
    "path": "iCN900/Energy_metabolism.json",
    "reactions": 17,
-   "nodes": 100,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Channel-type facilitator; Diffusion",
-   "file": "Transport_and_exchange_Channel-type_facilitator_Diffusion.json",
-   "path": "iCN900/Transport_and_exchange_Channel-type_facilitator_Diffusion.json",
-   "reactions": 12,
-   "nodes": 58,
+   "nodes": 120,
    "combined": false,
    "canvas": false
   },
@@ -151,7 +151,7 @@
    "file": "Glycan_metabolism.json",
    "path": "iCN900/Glycan_metabolism.json",
    "reactions": 11,
-   "nodes": 71,
+   "nodes": 77,
    "combined": false,
    "canvas": false
   }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-10-11",
+ "generated": "2026-12-22",
  "base_url": "",
  "models": [
   {
@@ -16,8 +16,8 @@
   {
    "id": "Recon3D",
    "index": "Recon3D/model_index.json",
-   "map_count": 96,
-   "reactions": 10598,
+   "map_count": 97,
+   "reactions": 10600,
    "organism": "Homo sapiens",
    "species": "Homo sapiens",
    "common_name": "human",
@@ -106,7 +106,7 @@
   {
    "id": "iAM_Pb448",
    "index": "iAM_Pb448/model_index.json",
-   "map_count": 16,
+   "map_count": 15,
    "reactions": 1067,
    "organism": "Plasmodium berghei",
    "species": "Plasmodium berghei",
@@ -116,7 +116,7 @@
   {
    "id": "iAM_Pc455",
    "index": "iAM_Pc455/model_index.json",
-   "map_count": 15,
+   "map_count": 16,
    "reactions": 1074,
    "organism": "Plasmodium cynomolgi strain B",
    "species": "Plasmodium cynomolgi",
@@ -126,7 +126,7 @@
   {
    "id": "iAM_Pf480",
    "index": "iAM_Pf480/model_index.json",
-   "map_count": 15,
+   "map_count": 16,
    "reactions": 1083,
    "organism": "Plasmodium falciparum 3D7",
    "species": "Plasmodium falciparum",
@@ -156,7 +156,7 @@
   {
    "id": "iAPECO1_1312",
    "index": "iAPECO1_1312/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2735,
    "organism": "Escherichia coli APEC O1",
    "species": "Escherichia coli",
@@ -186,7 +186,7 @@
   {
    "id": "iBWG_1329",
    "index": "iBWG_1329/model_index.json",
-   "map_count": 32,
+   "map_count": 31,
    "reactions": 2741,
    "organism": "Escherichia coli BW2952",
    "species": "Escherichia coli",
@@ -197,7 +197,7 @@
    "id": "iCHOv1",
    "index": "iCHOv1/model_index.json",
    "map_count": 66,
-   "reactions": 6651,
+   "reactions": 6663,
    "organism": "Cricetulus griseus",
    "species": "Cricetulus griseus",
    "common_name": "Chinese hamster, CHO",
@@ -206,8 +206,8 @@
   {
    "id": "iCHOv1_DG44",
    "index": "iCHOv1_DG44/model_index.json",
-   "map_count": 41,
-   "reactions": 3940,
+   "map_count": 42,
+   "reactions": 3942,
    "organism": "Cricetulus griseus",
    "species": "Cricetulus griseus",
    "common_name": "Chinese hamster, CHO",
@@ -236,7 +236,7 @@
   {
    "id": "iE2348C_1286",
    "index": "iE2348C_1286/model_index.json",
-   "map_count": 29,
+   "map_count": 30,
    "reactions": 2703,
    "organism": "Escherichia coli O127:H6 str. E2348/69",
    "species": "Escherichia coli",
@@ -256,7 +256,7 @@
   {
    "id": "iEC1344_C",
    "index": "iEC1344_C/model_index.json",
-   "map_count": 31,
+   "map_count": 29,
    "reactions": 2726,
    "organism": "Escherichia coli C",
    "species": "Escherichia coli",
@@ -276,7 +276,7 @@
   {
    "id": "iEC1356_Bl21DE3",
    "index": "iEC1356_Bl21DE3/model_index.json",
-   "map_count": 32,
+   "map_count": 31,
    "reactions": 2740,
    "organism": "Escherichia coli BL21(DE3)",
    "species": "Escherichia coli",
@@ -286,7 +286,7 @@
   {
    "id": "iEC1364_W",
    "index": "iEC1364_W/model_index.json",
-   "map_count": 31,
+   "map_count": 32,
    "reactions": 2764,
    "organism": "Escherichia coli W",
    "species": "Escherichia coli",
@@ -296,7 +296,7 @@
   {
    "id": "iEC1368_DH5a",
    "index": "iEC1368_DH5a/model_index.json",
-   "map_count": 30,
+   "map_count": 31,
    "reactions": 2779,
    "organism": "Escherichia coli DH5[alpha]",
    "species": "Escherichia coli",
@@ -326,7 +326,7 @@
   {
    "id": "iECABU_c1320",
    "index": "iECABU_c1320/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2731,
    "organism": "Escherichia coli ABU 83972",
    "species": "Escherichia coli",
@@ -386,7 +386,7 @@
   {
    "id": "iECED1_1282",
    "index": "iECED1_1282/model_index.json",
-   "map_count": 32,
+   "map_count": 31,
    "reactions": 2706,
    "organism": "Escherichia coli ED1a",
    "species": "Escherichia coli",
@@ -416,7 +416,7 @@
   {
    "id": "iECIAI39_1322",
    "index": "iECIAI39_1322/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2721,
    "organism": "Escherichia coli IAI39",
    "species": "Escherichia coli",
@@ -446,7 +446,7 @@
   {
    "id": "iECO111_1330",
    "index": "iECO111_1330/model_index.json",
-   "map_count": 28,
+   "map_count": 30,
    "reactions": 2760,
    "organism": "Escherichia coli O111:H- str. 11128",
    "species": "Escherichia coli",
@@ -466,7 +466,7 @@
   {
    "id": "iECOK1_1307",
    "index": "iECOK1_1307/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2729,
    "organism": "Escherichia coli IHE3034",
    "species": "Escherichia coli",
@@ -486,7 +486,7 @@
   {
    "id": "iECS88_1305",
    "index": "iECS88_1305/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2729,
    "organism": "Escherichia coli S88",
    "species": "Escherichia coli",
@@ -496,7 +496,7 @@
   {
    "id": "iECSE_1348",
    "index": "iECSE_1348/model_index.json",
-   "map_count": 30,
+   "map_count": 29,
    "reactions": 2768,
    "organism": "Escherichia coli SE11",
    "species": "Escherichia coli",
@@ -536,7 +536,7 @@
   {
    "id": "iECW_1372",
    "index": "iECW_1372/model_index.json",
-   "map_count": 30,
+   "map_count": 29,
    "reactions": 2782,
    "organism": "Escherichia coli W",
    "species": "Escherichia coli",
@@ -556,7 +556,7 @@
   {
    "id": "iEK1008",
    "index": "iEK1008/model_index.json",
-   "map_count": 19,
+   "map_count": 20,
    "reactions": 1226,
    "organism": "Mycobacterium tuberculosis H37Rv",
    "species": "Mycobacterium tuberculosis",
@@ -566,7 +566,7 @@
   {
    "id": "iEKO11_1354",
    "index": "iEKO11_1354/model_index.json",
-   "map_count": 30,
+   "map_count": 29,
    "reactions": 2778,
    "organism": "Escherichia coli KO11FL",
    "species": "Escherichia coli",
@@ -576,7 +576,7 @@
   {
    "id": "iETEC_1333",
    "index": "iETEC_1333/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2756,
    "organism": "Escherichia coli ETEC H10407",
    "species": "Escherichia coli",
@@ -586,7 +586,7 @@
   {
    "id": "iEcDH1_1363",
    "index": "iEcDH1_1363/model_index.json",
-   "map_count": 30,
+   "map_count": 31,
    "reactions": 2750,
    "organism": "Escherichia coli DH1",
    "species": "Escherichia coli",
@@ -596,7 +596,7 @@
   {
    "id": "iEcE24377_1341",
    "index": "iEcE24377_1341/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2763,
    "organism": "Escherichia coli O139:H28 str. E24377A",
    "species": "Escherichia coli",
@@ -616,7 +616,7 @@
   {
    "id": "iEcSMS35_1347",
    "index": "iEcSMS35_1347/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2746,
    "organism": "Escherichia coli SMS-3-5",
    "species": "Escherichia coli",
@@ -626,7 +626,7 @@
   {
    "id": "iEcolC_1368",
    "index": "iEcolC_1368/model_index.json",
-   "map_count": 30,
+   "map_count": 31,
    "reactions": 2768,
    "organism": "Escherichia coli ATCC 8739",
    "species": "Escherichia coli",
@@ -646,7 +646,7 @@
   {
    "id": "iHN637",
    "index": "iHN637/model_index.json",
-   "map_count": 12,
+   "map_count": 11,
    "reactions": 785,
    "organism": "Clostridium ljungdahlii DSM 13528",
    "species": "Clostridium ljungdahlii",
@@ -696,7 +696,7 @@
   {
    "id": "iIT341",
    "index": "iIT341/model_index.json",
-   "map_count": 11,
+   "map_count": 13,
    "reactions": 554,
    "organism": "Helicobacter pylori 26695",
    "species": "Helicobacter pylori",
@@ -726,7 +726,7 @@
   {
    "id": "iJN678",
    "index": "iJN678/model_index.json",
-   "map_count": 14,
+   "map_count": 15,
    "reactions": 863,
    "organism": "Synechocystis sp. PCC 6803",
    "species": "Synechocystis sp.",
@@ -776,7 +776,7 @@
   {
    "id": "iLF82_1304",
    "index": "iLF82_1304/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2726,
    "organism": "Escherichia coli LF82",
    "species": "Escherichia coli",
@@ -806,7 +806,7 @@
   {
    "id": "iMM1415",
    "index": "iMM1415/model_index.json",
-   "map_count": 40,
+   "map_count": 41,
    "reactions": 3726,
    "organism": "Mus musculus",
    "species": "Mus musculus",
@@ -856,7 +856,7 @@
   {
    "id": "iNRG857_1313",
    "index": "iNRG857_1313/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2735,
    "organism": "Escherichia coli O83:H1 str. NRG 857C",
    "species": "Escherichia coli",
@@ -887,7 +887,7 @@
    "id": "iSB619",
    "index": "iSB619/model_index.json",
    "map_count": 12,
-   "reactions": 742,
+   "reactions": 743,
    "organism": "Staphylococcus aureus subsp. aureus N315",
    "species": "Staphylococcus aureus",
    "common_name": "staph",
@@ -906,7 +906,7 @@
   {
    "id": "iSDY_1059",
    "index": "iSDY_1059/model_index.json",
-   "map_count": 28,
+   "map_count": 29,
    "reactions": 2539,
    "organism": "Shigella dysenteriae Sd197",
    "species": "Shigella dysenteriae",
@@ -956,7 +956,7 @@
   {
    "id": "iS_1188",
    "index": "iS_1188/model_index.json",
-   "map_count": 28,
+   "map_count": 29,
    "reactions": 2619,
    "organism": "Shigella flexneri 2a str. 2457T",
    "species": "Shigella flexneri",
@@ -986,7 +986,7 @@
   {
    "id": "iUMN146_1321",
    "index": "iUMN146_1321/model_index.json",
-   "map_count": 31,
+   "map_count": 30,
    "reactions": 2735,
    "organism": "Escherichia coli UM146",
    "species": "Escherichia coli",
@@ -1016,7 +1016,7 @@
   {
    "id": "iWFL_1372",
    "index": "iWFL_1372/model_index.json",
-   "map_count": 30,
+   "map_count": 29,
    "reactions": 2782,
    "organism": "Escherichia coli W",
    "species": "Escherichia coli",
@@ -1026,7 +1026,7 @@
   {
    "id": "iY75_1357",
    "index": "iY75_1357/model_index.json",
-   "map_count": 31,
+   "map_count": 32,
    "reactions": 2759,
    "organism": "Escherichia coli str. K-12 substr. W3110",
    "species": "Escherichia coli",
@@ -1056,7 +1056,7 @@
   {
    "id": "iYS1720",
    "index": "iYS1720/model_index.json",
-   "map_count": 33,
+   "map_count": 34,
    "reactions": 3357,
    "organism": "Salmonella pan-reactome",
    "species": "Salmonella pan-reactome",
@@ -1066,7 +1066,7 @@
   {
    "id": "iYS854",
    "index": "iYS854/model_index.json",
-   "map_count": 16,
+   "map_count": 15,
    "reactions": 1455,
    "organism": "Staphylococcus aureus subsp. aureus USA300_TCH1516",
    "species": "Staphylococcus aureus",
@@ -1094,5 +1094,5 @@
    "search": "ic_1306 escherichia coli cft073 escherichia coli e. coli"
   }
  ],
- "map_count": 2914
+ "map_count": 2911
 }

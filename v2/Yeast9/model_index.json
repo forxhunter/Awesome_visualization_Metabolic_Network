@@ -7,7 +7,7 @@
    "file": "Yeast9_Canvas.json",
    "path": "Yeast9/Yeast9_Canvas.json",
    "reactions": 4105,
-   "nodes": 29227,
+   "nodes": 26547,
    "combined": true,
    "canvas": true
   },
@@ -16,7 +16,16 @@
    "file": "Carbohydrate_metabolism_Inositol_phosphate_Phosphatid_a95bb9.json",
    "path": "Yeast9/Carbohydrate_metabolism_Inositol_phosphate_Phosphatid_a95bb9.json",
    "reactions": 120,
-   "nodes": 763,
+   "nodes": 846,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Porphyrin and chlorophyll; Folate biosynthesis; Nicotinate and nicotinamide; +4 more",
+   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_e196f3.json",
+   "path": "Yeast9/Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_e196f3.json",
+   "reactions": 120,
+   "nodes": 791,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +34,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransferase.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransferase.json",
    "reactions": 120,
-   "nodes": 1570,
+   "nodes": 895,
    "combined": false,
    "canvas": false
   },
@@ -34,7 +43,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Transport_membra_416d29.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Transport_membra_416d29.json",
    "reactions": 120,
-   "nodes": 831,
+   "nodes": 720,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +52,7 @@
    "file": "Other_metabolism_SLIME_reaction_Cardiolipin_slime_rxn_9cf76c.json",
    "path": "Yeast9/Other_metabolism_SLIME_reaction_Cardiolipin_slime_rxn_9cf76c.json",
    "reactions": 120,
-   "nodes": 1093,
+   "nodes": 930,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +61,7 @@
    "file": "Transport_and_exchange_Exchange_reaction_amino_acids_74e597.json",
    "path": "Yeast9/Transport_and_exchange_Exchange_reaction_amino_acids_74e597.json",
    "reactions": 120,
-   "nodes": 481,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +70,7 @@
    "file": "Transport_and_exchange_Exchange_reaction_lipids_nucle_079ad7.json",
    "path": "Yeast9/Transport_and_exchange_Exchange_reaction_lipids_nucle_079ad7.json",
    "reactions": 120,
-   "nodes": 488,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +79,7 @@
    "file": "Transport_and_exchange_Transport_c_erm_Exchange_react_5a270a.json",
    "path": "Yeast9/Transport_and_exchange_Transport_c_erm_Exchange_react_5a270a.json",
    "reactions": 120,
-   "nodes": 615,
+   "nodes": 589,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +88,7 @@
    "file": "Transport_and_exchange_Transport_c_p_Transport_c_n.json",
    "path": "Yeast9/Transport_and_exchange_Transport_c_p_Transport_c_n.json",
    "reactions": 120,
-   "nodes": 690,
+   "nodes": 654,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +97,7 @@
    "file": "Transport_and_exchange_Transport_c_v_Transport_c_m_UTP.json",
    "path": "Yeast9/Transport_and_exchange_Transport_c_v_Transport_c_m_UTP.json",
    "reactions": 120,
-   "nodes": 696,
+   "nodes": 768,
    "combined": false,
    "canvas": false
   },
@@ -97,25 +106,7 @@
    "file": "Transport_and_exchange_Transport_ce_erm_Transport_er_eafb72.json",
    "path": "Yeast9/Transport_and_exchange_Transport_ce_erm_Transport_er_eafb72.json",
    "reactions": 120,
-   "nodes": 606,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Amino acid metabolism: Arginine and proline; Glycine, serine and threonine; +2 more",
-   "file": "Amino_acid_metabolism_Arginine_and_proline_Glycine_se_a36240.json",
-   "path": "Yeast9/Amino_acid_metabolism_Arginine_and_proline_Glycine_se_a36240.json",
-   "reactions": 119,
-   "nodes": 850,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Porphyrin and chlorophyll; Folate biosynthesis; Thiamine; +4 more",
-   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_385cf3.json",
-   "path": "Yeast9/Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_385cf3.json",
-   "reactions": 119,
-   "nodes": 827,
+   "nodes": 598,
    "combined": false,
    "canvas": false
   },
@@ -124,7 +115,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransfe_382a6f.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransfe_382a6f.json",
    "reactions": 119,
-   "nodes": 1128,
+   "nodes": 793,
    "combined": false,
    "canvas": false
   },
@@ -133,25 +124,16 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Phospholipase_ce_7b1d38.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Phospholipase_ce_7b1d38.json",
    "reactions": 119,
-   "nodes": 742,
+   "nodes": 689,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Alanine, aspartate and glutamate; Arginine biosynthesis; Glutathione; Tryptophan; +3 more",
-   "file": "Amino_acid_metabolism_Alanine_aspartate_and_glutamate_47fb75.json",
-   "path": "Yeast9/Amino_acid_metabolism_Alanine_aspartate_and_glutamate_47fb75.json",
-   "reactions": 118,
-   "nodes": 834,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; Transport [c, ce]; Other transport and exchange",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_30ffbc.json",
-   "path": "Yeast9/Transport_and_exchange_Biomass_and_exchange_Transport_30ffbc.json",
-   "reactions": 118,
-   "nodes": 750,
+   "name": "Transport and exchange: Biomass and exchange; Transport [c, ce]; Transport [c, gm]",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_faf565.json",
+   "path": "Yeast9/Transport_and_exchange_Biomass_and_exchange_Transport_faf565.json",
+   "reactions": 119,
+   "nodes": 749,
    "combined": false,
    "canvas": false
   },
@@ -159,17 +141,26 @@
    "name": "Transport and exchange: Complex alcohol; Transport [c, e]; Transport [c, g]; Growth; Transport [erm, n]; +1 more",
    "file": "Transport_and_exchange_Complex_alcohol_Transport_c_e_cdd1ed.json",
    "path": "Yeast9/Transport_and_exchange_Complex_alcohol_Transport_c_e_cdd1ed.json",
-   "reactions": 118,
-   "nodes": 743,
+   "reactions": 119,
+   "nodes": 809,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Cysteine and methionine; tRNA; +1 more",
-   "file": "Amino_acid_metabolism_Cysteine_and_methionine_tRNA_1_more.json",
-   "path": "Yeast9/Amino_acid_metabolism_Cysteine_and_methionine_tRNA_1_more.json",
+   "name": "Amino acid metabolism: Alanine, aspartate and glutamate; Arginine biosynthesis; Glutathione; Tryptophan; +3 more",
+   "file": "Amino_acid_metabolism_Alanine_aspartate_and_glutamate_47fb75.json",
+   "path": "Yeast9/Amino_acid_metabolism_Alanine_aspartate_and_glutamate_47fb75.json",
    "reactions": 117,
-   "nodes": 893,
+   "nodes": 787,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Arginine and proline; Glycine, serine and threonine; +2 more",
+   "file": "Amino_acid_metabolism_Arginine_and_proline_Glycine_se_a36240.json",
+   "path": "Yeast9/Amino_acid_metabolism_Arginine_and_proline_Glycine_se_a36240.json",
+   "reactions": 117,
+   "nodes": 825,
    "combined": false,
    "canvas": false
   },
@@ -178,7 +169,7 @@
    "file": "Carbohydrate_metabolism_Inositol_phosphate_Phosphatas_dbf6ad.json",
    "path": "Yeast9/Carbohydrate_metabolism_Inositol_phosphate_Phosphatas_dbf6ad.json",
    "reactions": 117,
-   "nodes": 776,
+   "nodes": 769,
    "combined": false,
    "canvas": false
   },
@@ -187,7 +178,16 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransfe_3575f2.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Mlcl_acyltransfe_3575f2.json",
    "reactions": 117,
-   "nodes": 1119,
+   "nodes": 839,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: tRNA; Cysteine and methionine; Valine, leucine and isoleucine",
+   "file": "Amino_acid_metabolism_tRNA_Cysteine_and_methionine_Va_bbb7e9.json",
+   "path": "Yeast9/Amino_acid_metabolism_tRNA_Cysteine_and_methionine_Va_bbb7e9.json",
+   "reactions": 116,
+   "nodes": 849,
    "combined": false,
    "canvas": false
   },
@@ -196,7 +196,7 @@
    "file": "Lipid_metabolism_Fatty_acid_ester_pathway_Fatty_acid_34ea6c.json",
    "path": "Yeast9/Lipid_metabolism_Fatty_acid_ester_pathway_Fatty_acid_34ea6c.json",
    "reactions": 116,
-   "nodes": 850,
+   "nodes": 796,
    "combined": false,
    "canvas": false
   },
@@ -205,7 +205,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Vacuolar_Mlcl_ac_d8291e.json",
    "path": "Yeast9/Lipid_metabolism_Glycerophospholipid_Vacuolar_Mlcl_ac_d8291e.json",
    "reactions": 116,
-   "nodes": 814,
+   "nodes": 730,
    "combined": false,
    "canvas": false
   },
@@ -213,8 +213,8 @@
    "name": "Carbohydrate metabolism: Glycolysis / gluconeogenesis; Citrate cycle (TCA cycle); Starch and sucrose; +1 more",
    "file": "Carbohydrate_metabolism_Glycolysis_gluconeogenesis_Ci_3e0a3c.json",
    "path": "Yeast9/Carbohydrate_metabolism_Glycolysis_gluconeogenesis_Ci_3e0a3c.json",
-   "reactions": 114,
-   "nodes": 899,
+   "reactions": 115,
+   "nodes": 740,
    "combined": false,
    "canvas": false
   },
@@ -223,7 +223,7 @@
    "file": "Other_metabolism_Sphingoglycolipid_Inositolphosphotra_1de005.json",
    "path": "Yeast9/Other_metabolism_Sphingoglycolipid_Inositolphosphotra_1de005.json",
    "reactions": 114,
-   "nodes": 603,
+   "nodes": 811,
    "combined": false,
    "canvas": false
   },
@@ -232,7 +232,7 @@
    "file": "Lipid_metabolism_Glycerolipid_phosphatidate_Glycerol_6d4546.json",
    "path": "Yeast9/Lipid_metabolism_Glycerolipid_phosphatidate_Glycerol_6d4546.json",
    "reactions": 113,
-   "nodes": 1129,
+   "nodes": 914,
    "combined": false,
    "canvas": false
   },
@@ -241,7 +241,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Diacylglycerol_acyltransferase.json",
    "path": "Yeast9/Lipid_metabolism_Glycerolipid_Diacylglycerol_acyltransferase.json",
    "reactions": 112,
-   "nodes": 1159,
+   "nodes": 1020,
    "combined": false,
    "canvas": false
   },
@@ -250,7 +250,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Transport_membrane-lipi_8fc60d.json",
    "path": "Yeast9/Lipid_metabolism_Glycerolipid_Transport_membrane-lipi_8fc60d.json",
    "reactions": 110,
-   "nodes": 620,
+   "nodes": 602,
    "combined": false,
    "canvas": false
   },
@@ -258,8 +258,8 @@
    "name": "Nucleotide metabolism: Purine; Cyclic nucleotide",
    "file": "Nucleotide_metabolism_Purine_Cyclic_nucleotide.json",
    "path": "Yeast9/Nucleotide_metabolism_Purine_Cyclic_nucleotide.json",
-   "reactions": 97,
-   "nodes": 855,
+   "reactions": 99,
+   "nodes": 677,
    "combined": false,
    "canvas": false
   },
@@ -268,7 +268,7 @@
    "file": "Carbohydrate_metabolism_Alternate_carbon_Fructose_and_58b842.json",
    "path": "Yeast9/Carbohydrate_metabolism_Alternate_carbon_Fructose_and_58b842.json",
    "reactions": 93,
-   "nodes": 615,
+   "nodes": 595,
    "combined": false,
    "canvas": false
   },
@@ -277,7 +277,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Triglyceride_slime_rxn_1.json",
    "path": "Yeast9/Lipid_metabolism_Glycerolipid_Triglyceride_slime_rxn_1.json",
    "reactions": 93,
-   "nodes": 913,
+   "nodes": 609,
    "combined": false,
    "canvas": false
   },
@@ -286,7 +286,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Lipase_lipid_particle.json",
    "path": "Yeast9/Lipid_metabolism_Glycerolipid_Lipase_lipid_particle.json",
    "reactions": 92,
-   "nodes": 743,
+   "nodes": 760,
    "combined": false,
    "canvas": false
   },
@@ -295,7 +295,7 @@
    "file": "Lipid_metabolism_Sphingolipid.json",
    "path": "Yeast9/Lipid_metabolism_Sphingolipid.json",
    "reactions": 92,
-   "nodes": 752,
+   "nodes": 679,
    "combined": false,
    "canvas": false
   },
@@ -304,7 +304,7 @@
    "file": "Lipid_metabolism_Steroid_biosynthesis_Biosynthesis_of_a9a584.json",
    "path": "Yeast9/Lipid_metabolism_Steroid_biosynthesis_Biosynthesis_of_a9a584.json",
    "reactions": 90,
-   "nodes": 804,
+   "nodes": 598,
    "combined": false,
    "canvas": false
   },
@@ -313,7 +313,7 @@
    "file": "Lipid_metabolism_Fatty_acid_degradation.json",
    "path": "Yeast9/Lipid_metabolism_Fatty_acid_degradation.json",
    "reactions": 84,
-   "nodes": 531,
+   "nodes": 470,
    "combined": false,
    "canvas": false
   },
@@ -322,7 +322,7 @@
    "file": "Nucleotide_metabolism_Pyrimidine.json",
    "path": "Yeast9/Nucleotide_metabolism_Pyrimidine.json",
    "reactions": 71,
-   "nodes": 487,
+   "nodes": 500,
    "combined": false,
    "canvas": false
   },
@@ -331,7 +331,7 @@
    "file": "Other_metabolism_SLIME_reaction_Phosphorylceramide_sl_42d442.json",
    "path": "Yeast9/Other_metabolism_SLIME_reaction_Phosphorylceramide_sl_42d442.json",
    "reactions": 50,
-   "nodes": 407,
+   "nodes": 398,
    "combined": false,
    "canvas": false
   },
@@ -340,7 +340,7 @@
    "file": "Energy_metabolism.json",
    "path": "Yeast9/Energy_metabolism.json",
    "reactions": 38,
-   "nodes": 236,
+   "nodes": 249,
    "combined": false,
    "canvas": false
   },
@@ -349,7 +349,7 @@
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "Yeast9/Terpenoid_and_polyketide_metabolism.json",
    "reactions": 37,
-   "nodes": 258,
+   "nodes": 233,
    "combined": false,
    "canvas": false
   },
@@ -358,7 +358,7 @@
    "file": "Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_2da046.json",
    "path": "Yeast9/Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_2da046.json",
    "reactions": 36,
-   "nodes": 304,
+   "nodes": 276,
    "combined": false,
    "canvas": false
   },
@@ -367,16 +367,16 @@
    "file": "Glycan_metabolism.json",
    "path": "Yeast9/Glycan_metabolism.json",
    "reactions": 34,
-   "nodes": 237,
+   "nodes": 221,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport [c, gm]; Transport [p, m]",
-   "file": "Transport_and_exchange_Transport_c_gm_Transport_p_m.json",
-   "path": "Yeast9/Transport_and_exchange_Transport_c_gm_Transport_p_m.json",
-   "reactions": 12,
-   "nodes": 66,
+   "name": "Transport and exchange: Transport [p, m]; Other transport and exchange",
+   "file": "Transport_and_exchange_Transport_p_m_Other_transport_0eae25.json",
+   "path": "Yeast9/Transport_and_exchange_Transport_p_m_Other_transport_0eae25.json",
+   "reactions": 9,
+   "nodes": 47,
    "combined": false,
    "canvas": false
   },
@@ -384,8 +384,8 @@
    "name": "Amino acid metabolism: Lysine",
    "file": "Amino_acid_metabolism_Lysine.json",
    "path": "Yeast9/Amino_acid_metabolism_Lysine.json",
-   "reactions": 7,
-   "nodes": 46,
+   "reactions": 8,
+   "nodes": 53,
    "combined": false,
    "canvas": false
   },

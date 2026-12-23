@@ -7,7 +7,7 @@
    "file": "iND750_Canvas.json",
    "path": "iND750/iND750_Canvas.json",
    "reactions": 1266,
-   "nodes": 9232,
+   "nodes": 8501,
    "combined": true,
    "canvas": true
   },
@@ -16,7 +16,7 @@
    "file": "Transport_and_exchange_Transport_Mitochondrial_Transp_d52ee2.json",
    "path": "iND750/Transport_and_exchange_Transport_Mitochondrial_Transp_d52ee2.json",
    "reactions": 120,
-   "nodes": 627,
+   "nodes": 687,
    "combined": false,
    "canvas": false
   },
@@ -25,16 +25,7 @@
    "file": "Transport_and_exchange_Arabinose.json",
    "path": "iND750/Transport_and_exchange_Arabinose.json",
    "reactions": 119,
-   "nodes": 607,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; Transport, Peroxisomal; Transport, Nuclear",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_4ce5b6.json",
-   "path": "iND750/Transport_and_exchange_Biomass_and_exchange_Transport_4ce5b6.json",
-   "reactions": 119,
-   "nodes": 824,
+   "nodes": 753,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +34,16 @@
    "file": "Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_491b5a.json",
    "path": "iND750/Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_491b5a.json",
    "reactions": 117,
-   "nodes": 825,
+   "nodes": 789,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Transport, Peroxisomal; Transport, Nuclear",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_4ce5b6.json",
+   "path": "iND750/Transport_and_exchange_Biomass_and_exchange_Transport_4ce5b6.json",
+   "reactions": 117,
+   "nodes": 834,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +52,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange.json",
    "path": "iND750/Transport_and_exchange_Extracellular_exchange.json",
    "reactions": 116,
-   "nodes": 468,
+   "nodes": 464,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Amino_acid_metabolism_Glycine_and_Serine_Histidine_Th_ab1bb4.json",
    "path": "iND750/Amino_acid_metabolism_Glycine_and_Serine_Histidine_Th_ab1bb4.json",
    "reactions": 115,
-   "nodes": 890,
+   "nodes": 849,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Carbohydrate_metabolism.json",
    "path": "iND750/Carbohydrate_metabolism.json",
    "reactions": 110,
-   "nodes": 856,
+   "nodes": 767,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +79,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Biosynthesis_Sphingolipid_df5726.json",
    "path": "iND750/Lipid_metabolism_Fatty_Acid_Biosynthesis_Sphingolipid_df5726.json",
    "reactions": 107,
-   "nodes": 941,
+   "nodes": 893,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +88,7 @@
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iND750/Cofactor_and_vitamin_metabolism.json",
    "reactions": 100,
-   "nodes": 718,
+   "nodes": 710,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +97,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Degradation_Phospholipid_75960b.json",
    "path": "iND750/Lipid_metabolism_Fatty_Acid_Degradation_Phospholipid_75960b.json",
    "reactions": 99,
-   "nodes": 880,
+   "nodes": 741,
    "combined": false,
    "canvas": false
   },
@@ -105,8 +105,8 @@
    "name": "Nucleotide metabolism",
    "file": "Nucleotide_metabolism.json",
    "path": "iND750/Nucleotide_metabolism.json",
-   "reactions": 90,
-   "nodes": 828,
+   "reactions": 92,
+   "nodes": 623,
    "combined": false,
    "canvas": false
   },
@@ -115,7 +115,7 @@
    "file": "Energy_metabolism.json",
    "path": "iND750/Energy_metabolism.json",
    "reactions": 20,
-   "nodes": 115,
+   "nodes": 135,
    "combined": false,
    "canvas": false
   },
@@ -133,7 +133,7 @@
    "file": "Other_metabolism.json",
    "path": "iND750/Other_metabolism.json",
    "reactions": 10,
-   "nodes": 61,
+   "nodes": 60,
    "combined": false,
    "canvas": false
   },

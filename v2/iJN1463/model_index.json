@@ -7,7 +7,7 @@
    "file": "iJN1463_Canvas.json",
    "path": "iJN1463/iJN1463_Canvas.json",
    "reactions": 2927,
-   "nodes": 21250,
+   "nodes": 18879,
    "combined": true,
    "canvas": true
   },
@@ -16,16 +16,25 @@
    "file": "Amino_acid_metabolism_tRNA_Charging_Phenylalanine_Tyr_8578ad.json",
    "path": "iJN1463/Amino_acid_metabolism_tRNA_Charging_Phenylalanine_Tyr_8578ad.json",
    "reactions": 120,
-   "nodes": 902,
+   "nodes": 912,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Glycolysis; Alternate Carbon Ascorbate and Aldarate; Alternate Carbon; +5 more",
-   "file": "Carbohydrate_metabolism_Glycolysis_Alternate_Carbon_A_dbe803.json",
-   "path": "iJN1463/Carbohydrate_metabolism_Glycolysis_Alternate_Carbon_A_dbe803.json",
+   "name": "Carbohydrate metabolism: Alternate Carbon and Nitrogen source Nucleotide; +7 more",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_8f7784.json",
+   "path": "iJN1463/Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_8f7784.json",
    "reactions": 120,
-   "nodes": 940,
+   "nodes": 733,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Fatty Acid Biosynthesis; +1 more",
+   "file": "Lipid_metabolism_Fatty_Acid_Biosynthesis_1_more.json",
+   "path": "iJN1463/Lipid_metabolism_Fatty_Acid_Biosynthesis_1_more.json",
+   "reactions": 120,
+   "nodes": 807,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +61,7 @@
    "file": "Xenobiotic_degradation.json",
    "path": "iJN1463/Xenobiotic_degradation.json",
    "reactions": 120,
-   "nodes": 965,
+   "nodes": 735,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +70,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Octanoate_Fatty-acid-coa_dbae58.json",
    "path": "iJN1463/Lipid_metabolism_Fatty_Acid_Octanoate_Fatty-acid-coa_dbae58.json",
    "reactions": 119,
-   "nodes": 1414,
+   "nodes": 825,
    "combined": false,
    "canvas": false
   },
@@ -70,16 +79,16 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc_Tr_2bb86f.json",
    "path": "iJN1463/Transport_and_exchange_Extracellular_exchange_Zinc_Tr_2bb86f.json",
    "reactions": 119,
-   "nodes": 535,
+   "nodes": 530,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport solvent extrusion; Transport Inner Membrane; Intracellular demand",
-   "file": "Transport_and_exchange_Transport_solvent_extrusion_Tr_00fc40.json",
-   "path": "iJN1463/Transport_and_exchange_Transport_solvent_extrusion_Tr_00fc40.json",
+   "name": "Transport and exchange: Transport Outer Membrane; Aliphatic open-chain ketones",
+   "file": "Transport_and_exchange_Transport_Outer_Membrane_Aliph_f280ad.json",
+   "path": "iJN1463/Transport_and_exchange_Transport_Outer_Membrane_Aliph_f280ad.json",
    "reactions": 119,
-   "nodes": 699,
+   "nodes": 714,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +97,25 @@
    "file": "Amino_acid_metabolism_Lysine_Arginine_and_Proline_Val_e2e294.json",
    "path": "iJN1463/Amino_acid_metabolism_Lysine_Arginine_and_Proline_Val_e2e294.json",
    "reactions": 118,
-   "nodes": 1112,
+   "nodes": 811,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Folate Biosynthesis; +9 more",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_0cb4c3.json",
+   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_0cb4c3.json",
+   "reactions": 118,
+   "nodes": 763,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Porphyrin and Chlorophyll; +4 more",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_0dc282.json",
+   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_0dc282.json",
+   "reactions": 118,
+   "nodes": 794,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +124,16 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Cardiolipin_Phos_beb57a.json",
    "path": "iJN1463/Lipid_metabolism_Glycerophospholipid_Cardiolipin_Phos_beb57a.json",
    "reactions": 118,
-   "nodes": 919,
+   "nodes": 864,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Alternate Carbon and Nitrogen source Dipeptide; Glycolysis; TCA Cycle",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_e9f1ec.json",
+   "path": "iJN1463/Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_e9f1ec.json",
+   "reactions": 116,
+   "nodes": 736,
    "combined": false,
    "canvas": false
   },
@@ -105,53 +141,8 @@
    "name": "Carbohydrate metabolism: Alternate Carbon and Nitrogen source Amines and Polyamines; +1 more",
    "file": "Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_feb101.json",
    "path": "iJN1463/Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_feb101.json",
-   "reactions": 116,
-   "nodes": 976,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Porphyrin and Chlorophyll; +3 more",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_64bd12.json",
-   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_64bd12.json",
-   "reactions": 116,
-   "nodes": 893,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Fatty Acid Biosynthesis; +1 more",
-   "file": "Lipid_metabolism_Fatty_Acid_Biosynthesis_1_more.json",
-   "path": "iJN1463/Lipid_metabolism_Fatty_Acid_Biosynthesis_1_more.json",
-   "reactions": 116,
-   "nodes": 830,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport Outer Membrane; Plant growth promoting",
-   "file": "Transport_and_exchange_Transport_Outer_Membrane_Plant_cee19e.json",
-   "path": "iJN1463/Transport_and_exchange_Transport_Outer_Membrane_Plant_cee19e.json",
-   "reactions": 116,
-   "nodes": 769,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Carbohydrate metabolism: Alternate Carbon and Nitrogen source Dipeptide; TCA Cycle; +1 more",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_132bd6.json",
-   "path": "iJN1463/Carbohydrate_metabolism_Alternate_Carbon_and_Nitrogen_132bd6.json",
    "reactions": 115,
-   "nodes": 842,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Biotin Biosynthesis; +8 more",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_c39448.json",
-   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_c39448.json",
-   "reactions": 114,
-   "nodes": 804,
+   "nodes": 753,
    "combined": false,
    "canvas": false
   },
@@ -160,7 +151,7 @@
    "file": "Lipid_metabolism_PHAs_Hydroxy_Hydroxyacyl_Hydroxyacyl_b33bc4.json",
    "path": "iJN1463/Lipid_metabolism_PHAs_Hydroxy_Hydroxyacyl_Hydroxyacyl_b33bc4.json",
    "reactions": 114,
-   "nodes": 976,
+   "nodes": 826,
    "combined": false,
    "canvas": false
   },
@@ -169,7 +160,7 @@
    "file": "Lipid_metabolism_PHAs_Hydroxy_Phenyl_1_Glycerophospho_abce68.json",
    "path": "iJN1463/Lipid_metabolism_PHAs_Hydroxy_Phenyl_1_Glycerophospho_abce68.json",
    "reactions": 114,
-   "nodes": 884,
+   "nodes": 840,
    "combined": false,
    "canvas": false
   },
@@ -178,7 +169,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Enoyl_Fatty-acid-coa_4.json",
    "path": "iJN1463/Lipid_metabolism_Fatty_Acid_Enoyl_Fatty-acid-coa_4.json",
    "reactions": 113,
-   "nodes": 815,
+   "nodes": 724,
    "combined": false,
    "canvas": false
   },
@@ -187,7 +178,7 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iJN1463/Nucleotide_metabolism.json",
    "reactions": 113,
-   "nodes": 936,
+   "nodes": 771,
    "combined": false,
    "canvas": false
   },
@@ -196,16 +187,7 @@
    "file": "Transport_and_exchange_Biomass_and_exchange_Heavy_Met_df237e.json",
    "path": "iJN1463/Transport_and_exchange_Biomass_and_exchange_Heavy_Met_df237e.json",
    "reactions": 113,
-   "nodes": 977,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Iron uptake and metabolism; Aliphatic open-chain ketones",
-   "file": "Transport_and_exchange_Iron_uptake_and_metabolism_Ali_9e68af.json",
-   "path": "iJN1463/Transport_and_exchange_Iron_uptake_and_metabolism_Ali_9e68af.json",
-   "reactions": 105,
-   "nodes": 781,
+   "nodes": 1094,
    "combined": false,
    "canvas": false
   },
@@ -214,7 +196,34 @@
    "file": "Glycan_metabolism.json",
    "path": "iJN1463/Glycan_metabolism.json",
    "reactions": 104,
-   "nodes": 756,
+   "nodes": 686,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Iron uptake and metabolism; Plant growth promoting",
+   "file": "Transport_and_exchange_Iron_uptake_and_metabolism_Pla_1021f2.json",
+   "path": "iJN1463/Transport_and_exchange_Iron_uptake_and_metabolism_Pla_1021f2.json",
+   "reactions": 100,
+   "nodes": 714,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Transport solvent extrusion; Transport Inner Membrane",
+   "file": "Transport_and_exchange_Transport_solvent_extrusion_Tr_abc54b.json",
+   "path": "iJN1463/Transport_and_exchange_Transport_solvent_extrusion_Tr_abc54b.json",
+   "reactions": 91,
+   "nodes": 661,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Alginate biosynthesis; Intracellular demand",
+   "file": "Transport_and_exchange_Alginate_biosynthesis_Intracel_77f194.json",
+   "path": "iJN1463/Transport_and_exchange_Alginate_biosynthesis_Intracel_77f194.json",
+   "reactions": 71,
+   "nodes": 350,
    "combined": false,
    "canvas": false
   },
@@ -223,7 +232,16 @@
    "file": "Energy_metabolism.json",
    "path": "iJN1463/Energy_metabolism.json",
    "reactions": 65,
-   "nodes": 489,
+   "nodes": 453,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Histidine; Methionine; Cysteine; Urea cycleamino group; +1 more",
+   "file": "Amino_acid_metabolism_Histidine_Methionine_Cysteine_U_c85644.json",
+   "path": "iJN1463/Amino_acid_metabolism_Histidine_Methionine_Cysteine_U_c85644.json",
+   "reactions": 64,
+   "nodes": 399,
    "combined": false,
    "canvas": false
   },
@@ -231,35 +249,8 @@
    "name": "Carbohydrate metabolism: Gluconeogenesis; Pyruvate; Alternate Carbon Propanoate; Butanoate; +3 more",
    "file": "Carbohydrate_metabolism_Gluconeogenesis_Pyruvate_Alte_58107e.json",
    "path": "iJN1463/Carbohydrate_metabolism_Gluconeogenesis_Pyruvate_Alte_58107e.json",
-   "reactions": 59,
-   "nodes": 450,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Amino acid metabolism: Alanine and Aspartate; Cysteine; Methionine; Urea cycleamino group; +1 more",
-   "file": "Amino_acid_metabolism_Alanine_and_Aspartate_Cysteine_5c8895.json",
-   "path": "iJN1463/Amino_acid_metabolism_Alanine_and_Aspartate_Cysteine_5c8895.json",
    "reactions": 58,
-   "nodes": 426,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Alginate biosynthesis",
-   "file": "Transport_and_exchange_Alginate_biosynthesis.json",
-   "path": "iJN1463/Transport_and_exchange_Alginate_biosynthesis.json",
-   "reactions": 40,
-   "nodes": 281,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Pyrroloquinoline quinone biosynthesis; +2 more",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_321704.json",
-   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_321704.json",
-   "reactions": 23,
-   "nodes": 134,
+   "nodes": 395,
    "combined": false,
    "canvas": false
   },
@@ -269,6 +260,15 @@
    "path": "iJN1463/Lipid_metabolism_Cell_Envelope_Biosynthesis_Lipid_A_B_3479f6.json",
    "reactions": 15,
    "nodes": 99,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis Riboflavin",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_918aba.json",
+   "path": "iJN1463/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_918aba.json",
+   "reactions": 7,
+   "nodes": 41,
    "combined": false,
    "canvas": false
   },

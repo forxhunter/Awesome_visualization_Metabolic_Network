@@ -6,26 +6,26 @@
    "name": "iSB619 - Staphylococcus aureus (staph)",
    "file": "iSB619_Canvas.json",
    "path": "iSB619/iSB619_Canvas.json",
-   "reactions": 742,
-   "nodes": 5556,
+   "reactions": 743,
+   "nodes": 5765,
    "combined": true,
    "canvas": true
-  },
-  {
-   "name": "Amino acid metabolism: Amino Acid; Tyrosine, Tryptophan, and Phenylalanine; +7 more",
-   "file": "Amino_acid_metabolism_Amino_Acid_Tyrosine_Tryptophan_811d8b.json",
-   "path": "iSB619/Amino_acid_metabolism_Amino_Acid_Tyrosine_Tryptophan_811d8b.json",
-   "reactions": 120,
-   "nodes": 814,
-   "combined": false,
-   "canvas": false
   },
   {
    "name": "Transport and exchange: Transport; Biomass and exchange; Other transport and exchange",
    "file": "Transport_and_exchange_Transport_Biomass_and_exchange_184637.json",
    "path": "iSB619/Transport_and_exchange_Transport_Biomass_and_exchange_184637.json",
+   "reactions": 117,
+   "nodes": 828,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Amino Acid; Tyrosine, Tryptophan, and Phenylalanine; +7 more",
+   "file": "Amino_acid_metabolism_Amino_Acid_Tyrosine_Tryptophan_811d8b.json",
+   "path": "iSB619/Amino_acid_metabolism_Amino_Acid_Tyrosine_Tryptophan_811d8b.json",
    "reactions": 116,
-   "nodes": 731,
+   "nodes": 773,
    "combined": false,
    "canvas": false
   },
@@ -33,8 +33,8 @@
    "name": "Carbohydrate metabolism",
    "file": "Carbohydrate_metabolism.json",
    "path": "iSB619/Carbohydrate_metabolism.json",
-   "reactions": 106,
-   "nodes": 1015,
+   "reactions": 105,
+   "nodes": 758,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +43,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Biomass_1f6a06.json",
    "path": "iSB619/Transport_and_exchange_Extracellular_exchange_Biomass_1f6a06.json",
    "reactions": 100,
-   "nodes": 1050,
+   "nodes": 1310,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +52,7 @@
    "file": "Lipid_metabolism.json",
    "path": "iSB619/Lipid_metabolism.json",
    "reactions": 77,
-   "nodes": 617,
+   "nodes": 573,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iSB619/Cofactor_and_vitamin_metabolism.json",
    "reactions": 63,
-   "nodes": 416,
+   "nodes": 413,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iSB619/Nucleotide_metabolism.json",
    "reactions": 60,
-   "nodes": 455,
+   "nodes": 402,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +79,7 @@
    "file": "Transport_and_exchange_D-gluconate_transport.json",
    "path": "iSB619/Transport_and_exchange_D-gluconate_transport.json",
    "reactions": 53,
-   "nodes": 367,
+   "nodes": 393,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +88,7 @@
    "file": "Glycan_metabolism.json",
    "path": "iSB619/Glycan_metabolism.json",
    "reactions": 25,
-   "nodes": 178,
+   "nodes": 176,
    "combined": false,
    "canvas": false
   },
@@ -97,16 +97,16 @@
    "file": "Energy_metabolism.json",
    "path": "iSB619/Energy_metabolism.json",
    "reactions": 15,
-   "nodes": 93,
+   "nodes": 99,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Valine, leucine and isoleucine degradation; Other amino acid",
-   "file": "Amino_acid_metabolism_Valine_leucine_and_isoleucine_d_6621c3.json",
-   "path": "iSB619/Amino_acid_metabolism_Valine_leucine_and_isoleucine_d_6621c3.json",
-   "reactions": 7,
-   "nodes": 53,
+   "name": "Amino acid metabolism: Cysteine and methionine; Valine, leucine and isoleucine degradation",
+   "file": "Amino_acid_metabolism_Cysteine_and_methionine_Valine_6f3985.json",
+   "path": "iSB619/Amino_acid_metabolism_Cysteine_and_methionine_Valine_6f3985.json",
+   "reactions": 12,
+   "nodes": 82,
    "combined": false,
    "canvas": false
   }

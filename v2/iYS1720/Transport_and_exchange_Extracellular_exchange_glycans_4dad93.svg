@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-357.3 -184.0 3306.6 3507.0" width="3307" height="3507">
-<rect x="-357.3" y="-184.0" width="3306.6" height="3507.0" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-360.3 -193.5 3319.6 3517.0" width="3320" height="3517">
+<rect x="-360.3" y="-193.5" width="3319.6" height="3517.0" fill="#ffffff"/>
 <g stroke-linecap="round" fill="none">
 <line x1="140.0" y1="100.0" x2="140.0" y2="145.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="140.0" y1="145.0" x2="140.0" y2="175.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -124,8 +124,7 @@
 <line x1="980.0" y1="975.0" x2="980.0" y2="1005.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1285.0" y1="945.0" x2="1285.0" y2="975.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1285.0" y1="975.0" x2="1285.0" y2="1005.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1260.0" y1="900.0" x2="1285.0" y2="900.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1285.0" y1="900.0" x2="1285.0" y2="945.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="1260.0" y1="900.0" x2="1285.0" y2="945.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="900.0" x2="1540.0" y2="945.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="945.0" x2="1540.0" y2="975.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="975.0" x2="1540.0" y2="1005.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -143,8 +142,7 @@
 <line x1="140.0" y1="1175.0" x2="140.0" y2="1205.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="445.0" y1="1145.0" x2="445.0" y2="1175.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="445.0" y1="1175.0" x2="445.0" y2="1205.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="420.0" y1="1100.0" x2="445.0" y2="1100.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="445.0" y1="1100.0" x2="445.0" y2="1145.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="420.0" y1="1100.0" x2="445.0" y2="1145.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1100.0" x2="700.0" y2="1145.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1145.0" x2="700.0" y2="1175.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1175.0" x2="700.0" y2="1205.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -847,8 +845,6 @@
 <circle cx="800.0" cy="2975.0" r="11.0" fill="#3a7bd5"/>
 <circle cx="800.0" cy="2945.0" r="6.0" fill="#7f8c99"/>
 <circle cx="800.0" cy="3005.0" r="6.0" fill="#7f8c99"/>
-<circle cx="1285.0" cy="900.0" r="6.0" fill="#7f8c99"/>
-<circle cx="445.0" cy="1100.0" r="6.0" fill="#7f8c99"/>
 </g>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="1294.7" y="1100.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">23dhb</text>
@@ -937,7 +933,7 @@
 <text x="454.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">g3pg</text>
 <text x="734.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">g3pi</text>
 <text x="1014.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">g3ps</text>
-<text x="1156.4" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">glyc3p</text>
+<text x="1294.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">glyc3p</text>
 <text x="1574.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">glyc</text>
 <text x="2134.7" y="300.0" font-size="19.8" fill="#6b7885" dominant-baseline="middle">gmp</text>
 <text x="2414.7" y="300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">gsn</text>
@@ -952,7 +948,7 @@
 <text x="1014.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">nac</text>
 <text x="1294.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">nmn</text>
 <text x="174.7" y="1100.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdca</text>
-<text x="316.4" y="1100.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdcea</text>
+<text x="454.7" y="1100.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdcea</text>
 <text x="1574.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">orot</text>
 <text x="1574.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">pheme</text>
 <text x="1864.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">pnto-R</text>
@@ -1010,23 +1006,23 @@
 <text x="177.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_g3pe_e</text>
 <text x="457.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_g3pg_e</text>
 <text x="737.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_g3pi_e</text>
-<text x="777.6" y="925.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_g3ps_e</text>
-<text x="1089.0" y="960.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glyc3p_e</text>
+<text x="774.8" y="925.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_g3ps_e</text>
+<text x="1094.4" y="960.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glyc3p_e</text>
 <text x="1577.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glyc_e</text>
 <text x="1857.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_hdca_e</text>
 <text x="2137.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_hdcea_e</text>
 <text x="2417.8" y="975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_inost_e</text>
-<text x="-54.4" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ocdca_e</text>
-<text x="249.0" y="1160.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ocdcea_e</text>
+<text x="-56.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ocdca_e</text>
+<text x="247.4" y="1160.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ocdcea_e</text>
 <text x="737.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ttdca_e</text>
 <text x="1017.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ttdcea_e</text>
-<text x="1065.6" y="1025.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_23dhb_e</text>
+<text x="1061.7" y="1025.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_23dhb_e</text>
 <text x="1577.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_4abz_e</text>
 <text x="1857.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_4hthr_e</text>
 <text x="2137.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_adocbl_e</text>
 <text x="2417.8" y="1175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ala_B_e</text>
 <text x="177.8" y="1375.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbi_e</text>
-<text x="241.2" y="1225.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbl1_e</text>
+<text x="247.1" y="1225.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbl1_e</text>
 <text x="737.8" y="1375.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_dxyl_e</text>
 <text x="1017.8" y="1375.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_nac_e</text>
 <text x="1297.8" y="1375.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_nmn_e</text>
@@ -1091,7 +1087,7 @@
 <text x="197.8" y="2975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_LPS41__L_e</text>
 <text x="517.8" y="2975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_LPS42_ST_e</text>
 <text x="837.8" y="2975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_LPS42_VL_e</text>
-<text x="-169.5" y="26.9" font-size="36.9" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (glycans and cell-wall precursors / nucleotides and nucleosides)</text>
-<text x="-169.5" y="3120.0" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
+<text x="-171.9" y="22.5" font-size="44.1" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (glycans and cell-wall precursors / nucleotides and nucleosides)</text>
+<text x="-171.9" y="3120.0" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
 </g>
 </svg>

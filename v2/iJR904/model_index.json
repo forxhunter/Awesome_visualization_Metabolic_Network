@@ -7,7 +7,7 @@
    "file": "iJR904_Canvas.json",
    "path": "iJR904/iJR904_Canvas.json",
    "reactions": 1075,
-   "nodes": 7161,
+   "nodes": 7051,
    "combined": true,
    "canvas": true
   },
@@ -16,7 +16,7 @@
    "file": "Amino_acid_metabolism_Arginine_and_Proline_Tyrosine_T_787ad3.json",
    "path": "iJR904/Amino_acid_metabolism_Arginine_and_Proline_Tyrosine_T_787ad3.json",
    "reactions": 120,
-   "nodes": 885,
+   "nodes": 813,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +25,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_sugars_c5b9ac.json",
    "path": "iJR904/Transport_and_exchange_Extracellular_exchange_sugars_c5b9ac.json",
    "reactions": 120,
-   "nodes": 482,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -34,16 +34,16 @@
    "file": "Carbohydrate_metabolism_Alternate_Carbon_D-Glucose_Gl_f2f5af.json",
    "path": "iJR904/Carbohydrate_metabolism_Alternate_Carbon_D-Glucose_Gl_f2f5af.json",
    "reactions": 119,
-   "nodes": 912,
+   "nodes": 862,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (Pyridoxal 5'-phosphate; Octaprenyl; +2); +1 more",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_82509f.json",
-   "path": "iJR904/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_82509f.json",
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (NMN C11H14N2O8P; Pyridoxal 5'-phosphate; +2); +2 more",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_773bdf.json",
+   "path": "iJR904/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_773bdf.json",
    "reactions": 118,
-   "nodes": 849,
+   "nodes": 799,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +52,7 @@
    "file": "Carbohydrate_metabolism_Alternate_Carbon_Methylmalony_11b4b0.json",
    "path": "iJR904/Carbohydrate_metabolism_Alternate_Carbon_Methylmalony_11b4b0.json",
    "reactions": 116,
-   "nodes": 1173,
+   "nodes": 796,
    "combined": false,
    "canvas": false
   },
@@ -60,8 +60,8 @@
    "name": "Transport and exchange: Biomass and exchange; Putative Transporters; Extracellular exchange (L-Tyrosine)",
    "file": "Transport_and_exchange_Biomass_and_exchange_Putative_95d1d3.json",
    "path": "iJR904/Transport_and_exchange_Biomass_and_exchange_Putative_95d1d3.json",
-   "reactions": 104,
-   "nodes": 649,
+   "reactions": 106,
+   "nodes": 749,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iJR904/Nucleotide_metabolism.json",
    "reactions": 101,
-   "nodes": 877,
+   "nodes": 749,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +79,7 @@
    "file": "Glycan_metabolism.json",
    "path": "iJR904/Glycan_metabolism.json",
    "reactions": 77,
-   "nodes": 526,
+   "nodes": 530,
    "combined": false,
    "canvas": false
   },
@@ -87,8 +87,8 @@
    "name": "Amino acid metabolism: Valine, Leucine, and Isoleucine; Methionine; Glycine and Serine; Histidine; +1 more",
    "file": "Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_M_7f3bbf.json",
    "path": "iJR904/Amino_acid_metabolism_Valine_Leucine_and_Isoleucine_M_7f3bbf.json",
-   "reactions": 65,
-   "nodes": 443,
+   "reactions": 63,
+   "nodes": 393,
    "combined": false,
    "canvas": false
   },
@@ -96,8 +96,8 @@
    "name": "Energy metabolism",
    "file": "Energy_metabolism.json",
    "path": "iJR904/Energy_metabolism.json",
-   "reactions": 39,
-   "nodes": 223,
+   "reactions": 38,
+   "nodes": 257,
    "combined": false,
    "canvas": false
   },
@@ -105,8 +105,8 @@
    "name": "Transport and exchange: Transport, Extracellular",
    "file": "Transport_and_exchange_Transport_Extracellular.json",
    "path": "iJR904/Transport_and_exchange_Transport_Extracellular.json",
-   "reactions": 32,
-   "nodes": 179,
+   "reactions": 33,
+   "nodes": 230,
    "combined": false,
    "canvas": false
   },
@@ -115,16 +115,16 @@
    "file": "Lipid_metabolism.json",
    "path": "iJR904/Lipid_metabolism.json",
    "reactions": 31,
-   "nodes": 266,
+   "nodes": 261,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (Riboflavin synthase Phosphomethylpyrimidine); +1 more",
-   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5d313a.json",
-   "path": "iJR904/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5d313a.json",
+   "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (Thiamine diphosphate)",
+   "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_bb8666.json",
+   "path": "iJR904/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_bb8666.json",
    "reactions": 19,
-   "nodes": 128,
+   "nodes": 121,
    "combined": false,
    "canvas": false
   },
@@ -133,7 +133,7 @@
    "file": "Carbohydrate_metabolism_Anaplerotic_reactions_Putative.json",
    "path": "iJR904/Carbohydrate_metabolism_Anaplerotic_reactions_Putative.json",
    "reactions": 14,
-   "nodes": 94,
+   "nodes": 100,
    "combined": false,
    "canvas": false
   }

@@ -7,25 +7,25 @@
    "file": "iRC1080_Canvas.json",
    "path": "iRC1080/iRC1080_Canvas.json",
    "reactions": 2191,
-   "nodes": 17802,
+   "nodes": 16168,
    "combined": true,
    "canvas": true
   },
   {
-   "name": "Amino acid metabolism: Glycine, serine and threonine; +4 more",
-   "file": "Amino_acid_metabolism_Glycine_serine_and_threonine_4_more.json",
-   "path": "iRC1080/Amino_acid_metabolism_Glycine_serine_and_threonine_4_more.json",
+   "name": "Amino acid metabolism: Arginine and proline; Selenoamino acid; Histidine; +4 more",
+   "file": "Amino_acid_metabolism_Arginine_and_proline_Selenoamin_a3d117.json",
+   "path": "iRC1080/Amino_acid_metabolism_Arginine_and_proline_Selenoamin_a3d117.json",
    "reactions": 120,
-   "nodes": 943,
+   "nodes": 822,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Methionine; Selenoamino acid; Histidine; +4 more",
-   "file": "Amino_acid_metabolism_Methionine_Selenoamino_acid_His_bdb164.json",
-   "path": "iRC1080/Amino_acid_metabolism_Methionine_Selenoamino_acid_His_bdb164.json",
+   "name": "Amino acid metabolism: Glycine, serine and threonine; Methionine; +3 more",
+   "file": "Amino_acid_metabolism_Glycine_serine_and_threonine_Me_f3611f.json",
+   "path": "iRC1080/Amino_acid_metabolism_Glycine_serine_and_threonine_Me_f3611f.json",
    "reactions": 120,
-   "nodes": 839,
+   "nodes": 828,
    "combined": false,
    "canvas": false
   },
@@ -34,16 +34,7 @@
    "file": "Carbohydrate_metabolism_Galactose_Propanoate_Butanoat_fe3bd3.json",
    "path": "iRC1080/Carbohydrate_metabolism_Galactose_Propanoate_Butanoat_fe3bd3.json",
    "reactions": 120,
-   "nodes": 853,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Glycerolipid (Acp substrate Phosphatidate phosphatase; +2)",
-   "file": "Lipid_metabolism_Glycerolipid_Acp_substrate_Phosphati_eb9161.json",
-   "path": "iRC1080/Lipid_metabolism_Glycerolipid_Acp_substrate_Phosphati_eb9161.json",
-   "reactions": 120,
-   "nodes": 1016,
+   "nodes": 811,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +43,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Omega_desaturase_1_Sphi_5320e9.json",
    "path": "iRC1080/Lipid_metabolism_Glycerolipid_Omega_desaturase_1_Sphi_5320e9.json",
    "reactions": 120,
-   "nodes": 1425,
+   "nodes": 1089,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +52,7 @@
    "file": "Transport_and_exchange_Biomass_and_exchange_Extracell_d51970.json",
    "path": "iRC1080/Transport_and_exchange_Biomass_and_exchange_Extracell_d51970.json",
    "reactions": 120,
-   "nodes": 1219,
+   "nodes": 1439,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +61,7 @@
    "file": "Transport_and_exchange_Transport_chloroplast_Other_tr_fbee01.json",
    "path": "iRC1080/Transport_and_exchange_Transport_chloroplast_Other_tr_fbee01.json",
    "reactions": 120,
-   "nodes": 635,
+   "nodes": 702,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +70,7 @@
    "file": "Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_861770.json",
    "path": "iRC1080/Cofactor_and_vitamin_metabolism_Porphyrin_and_chlorop_861770.json",
    "reactions": 119,
-   "nodes": 926,
+   "nodes": 853,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +79,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid_Fatty_acid.json",
    "path": "iRC1080/Lipid_metabolism_Glycerophospholipid_Fatty_acid.json",
    "reactions": 119,
-   "nodes": 1071,
+   "nodes": 928,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +88,7 @@
    "file": "Transport_and_exchange_Transport_mitochondria_Transpo_125ad8.json",
    "path": "iRC1080/Transport_and_exchange_Transport_mitochondria_Transpo_125ad8.json",
    "reactions": 118,
-   "nodes": 627,
+   "nodes": 707,
    "combined": false,
    "canvas": false
   },
@@ -106,7 +97,7 @@
    "file": "Carbohydrate_metabolism_Pyruvate_Glycolysis_Gluconeog_63f48d.json",
    "path": "iRC1080/Carbohydrate_metabolism_Pyruvate_Glycolysis_Gluconeog_63f48d.json",
    "reactions": 117,
-   "nodes": 869,
+   "nodes": 810,
    "combined": false,
    "canvas": false
   },
@@ -115,7 +106,7 @@
    "file": "Lipid_metabolism_Glycerolipid_Phospholipid_diacylglyc_6f0952.json",
    "path": "iRC1080/Lipid_metabolism_Glycerolipid_Phospholipid_diacylglyc_6f0952.json",
    "reactions": 115,
-   "nodes": 1708,
+   "nodes": 1069,
    "combined": false,
    "canvas": false
   },
@@ -123,8 +114,17 @@
    "name": "Lipid metabolism: Fatty acid biosynthesis; Biosynthesis of steroids",
    "file": "Lipid_metabolism_Fatty_acid_biosynthesis_Biosynthesis_119fc1.json",
    "path": "iRC1080/Lipid_metabolism_Fatty_acid_biosynthesis_Biosynthesis_119fc1.json",
+   "reactions": 113,
+   "nodes": 727,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Glycerolipid (Acp substrate Phosphatidate phosphatase; +2)",
+   "file": "Lipid_metabolism_Glycerolipid_Acp_substrate_Phosphati_eb9161.json",
+   "path": "iRC1080/Lipid_metabolism_Glycerolipid_Acp_substrate_Phosphati_eb9161.json",
    "reactions": 112,
-   "nodes": 1073,
+   "nodes": 855,
    "combined": false,
    "canvas": false
   },
@@ -133,7 +133,7 @@
    "file": "Transport_and_exchange_Transport_glyoxysome_Intracell_c772c6.json",
    "path": "iRC1080/Transport_and_exchange_Transport_glyoxysome_Intracell_c772c6.json",
    "reactions": 98,
-   "nodes": 501,
+   "nodes": 495,
    "combined": false,
    "canvas": false
   },
@@ -142,7 +142,7 @@
    "file": "Xenobiotic_degradation.json",
    "path": "iRC1080/Xenobiotic_degradation.json",
    "reactions": 98,
-   "nodes": 676,
+   "nodes": 685,
    "combined": false,
    "canvas": false
   },
@@ -151,7 +151,7 @@
    "file": "Nucleotide_metabolism_Purine.json",
    "path": "iRC1080/Nucleotide_metabolism_Purine.json",
    "reactions": 92,
-   "nodes": 679,
+   "nodes": 651,
    "combined": false,
    "canvas": false
   },
@@ -160,7 +160,7 @@
    "file": "Nucleotide_metabolism_Pyrimidine.json",
    "path": "iRC1080/Nucleotide_metabolism_Pyrimidine.json",
    "reactions": 59,
-   "nodes": 555,
+   "nodes": 493,
    "combined": false,
    "canvas": false
   },
@@ -168,17 +168,8 @@
    "name": "Amino acid metabolism: beta-Alanine; Cysteine and methionine; +5 more",
    "file": "Amino_acid_metabolism_beta-Alanine_Cysteine_and_methi_f8536e.json",
    "path": "iRC1080/Amino_acid_metabolism_beta-Alanine_Cysteine_and_methi_f8536e.json",
-   "reactions": 51,
-   "nodes": 361,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Energy metabolism",
-   "file": "Energy_metabolism.json",
-   "path": "iRC1080/Energy_metabolism.json",
-   "reactions": 51,
-   "nodes": 333,
+   "reactions": 58,
+   "nodes": 400,
    "combined": false,
    "canvas": false
   },
@@ -187,7 +178,25 @@
    "file": "Glycan_metabolism.json",
    "path": "iRC1080/Glycan_metabolism.json",
    "reactions": 51,
-   "nodes": 369,
+   "nodes": 342,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Energy metabolism",
+   "file": "Energy_metabolism.json",
+   "path": "iRC1080/Energy_metabolism.json",
+   "reactions": 47,
+   "nodes": 340,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: One carbon pool by folate; Vitamin B6; Riboflavin; Other cofactor and vitamin",
+   "file": "Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_216ad6.json",
+   "path": "iRC1080/Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_216ad6.json",
+   "reactions": 42,
+   "nodes": 317,
    "combined": false,
    "canvas": false
   },
@@ -196,16 +205,7 @@
    "file": "Lipid_metabolism_Fatty_acid_elongation_in_mitochondri_3e1aca.json",
    "path": "iRC1080/Lipid_metabolism_Fatty_acid_elongation_in_mitochondri_3e1aca.json",
    "reactions": 40,
-   "nodes": 353,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: One carbon pool by folate; Vitamin B6; Riboflavin",
-   "file": "Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_3ef2f9.json",
-   "path": "iRC1080/Cofactor_and_vitamin_metabolism_One_carbon_pool_by_fo_3ef2f9.json",
-   "reactions": 38,
-   "nodes": 290,
+   "nodes": 255,
    "combined": false,
    "canvas": false
   },
@@ -214,7 +214,7 @@
    "file": "Carbohydrate_metabolism_Starch_and_sucrose_Glycolysis_c03298.json",
    "path": "iRC1080/Carbohydrate_metabolism_Starch_and_sucrose_Glycolysis_c03298.json",
    "reactions": 35,
-   "nodes": 229,
+   "nodes": 242,
    "combined": false,
    "canvas": false
   },
@@ -223,7 +223,7 @@
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "iRC1080/Terpenoid_and_polyketide_metabolism.json",
    "reactions": 26,
-   "nodes": 179,
+   "nodes": 180,
    "combined": false,
    "canvas": false
   },
@@ -232,7 +232,7 @@
    "file": "Other_metabolism.json",
    "path": "iRC1080/Other_metabolism.json",
    "reactions": 12,
-   "nodes": 160,
+   "nodes": 158,
    "combined": false,
    "canvas": false
   }

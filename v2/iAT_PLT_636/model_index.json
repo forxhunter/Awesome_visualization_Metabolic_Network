@@ -7,34 +7,16 @@
    "file": "iAT_PLT_636_Canvas.json",
    "path": "iAT_PLT_636/iAT_PLT_636_Canvas.json",
    "reactions": 1008,
-   "nodes": 7223,
+   "nodes": 6298,
    "combined": true,
    "canvas": true
-  },
-  {
-   "name": "Amino acid metabolism: Tyrosine; Valine, Leucine, and Isoleucine; Tryptophan; Urea cycle/amino group; +1 more",
-   "file": "Amino_acid_metabolism_Tyrosine_Valine_Leucine_and_Iso_f4ca5f.json",
-   "path": "iAT_PLT_636/Amino_acid_metabolism_Tyrosine_Valine_Leucine_and_Iso_f4ca5f.json",
-   "reactions": 120,
-   "nodes": 867,
-   "combined": false,
-   "canvas": false
   },
   {
    "name": "Lipid metabolism: Expanded Glycerophospholipid (Phosphatidylinositol)",
    "file": "Lipid_metabolism_Expanded_Glycerophospholipid_Phospha_7b820d.json",
    "path": "iAT_PLT_636/Lipid_metabolism_Expanded_Glycerophospholipid_Phospha_7b820d.json",
    "reactions": 120,
-   "nodes": 1005,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Extracellular exchange; Biomass and exchange",
-   "file": "Transport_and_exchange_Extracellular_exchange_Biomass_09fe83.json",
-   "path": "iAT_PLT_636/Transport_and_exchange_Extracellular_exchange_Biomass_09fe83.json",
-   "reactions": 120,
-   "nodes": 534,
+   "nodes": 865,
    "combined": false,
    "canvas": false
   },
@@ -42,8 +24,17 @@
    "name": "Lipid metabolism: Expanded DAG; Eicosanoid; Carnitine shuttle; Glycerophospholipid",
    "file": "Lipid_metabolism_Expanded_DAG_Eicosanoid_Carnitine_sh_d37929.json",
    "path": "iAT_PLT_636/Lipid_metabolism_Expanded_DAG_Eicosanoid_Carnitine_sh_d37929.json",
-   "reactions": 117,
-   "nodes": 940,
+   "reactions": 119,
+   "nodes": 734,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Tyrosine; Valine, Leucine, and Isoleucine; Tryptophan; Urea cycle/amino group; +1 more",
+   "file": "Amino_acid_metabolism_Tyrosine_Valine_Leucine_and_Iso_f4ca5f.json",
+   "path": "iAT_PLT_636/Amino_acid_metabolism_Tyrosine_Valine_Leucine_and_Iso_f4ca5f.json",
+   "reactions": 118,
+   "nodes": 743,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +43,16 @@
    "file": "Lipid_metabolism_Expanded_Phospholipid_Expanded_Glyce_306028.json",
    "path": "iAT_PLT_636/Lipid_metabolism_Expanded_Phospholipid_Expanded_Glyce_306028.json",
    "reactions": 115,
-   "nodes": 1415,
+   "nodes": 859,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Extracellular exchange; Transport, Endoplasmic Reticular; +1 more",
+   "file": "Transport_and_exchange_Extracellular_exchange_Transpo_024b86.json",
+   "path": "iAT_PLT_636/Transport_and_exchange_Extracellular_exchange_Transpo_024b86.json",
+   "reactions": 114,
+   "nodes": 471,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,16 @@
    "file": "Carbohydrate_metabolism.json",
    "path": "iAT_PLT_636/Carbohydrate_metabolism.json",
    "reactions": 94,
-   "nodes": 976,
+   "nodes": 656,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Transport, Extracellular; Biomass and exchange; Intracellular source/sink; +1 more",
+   "file": "Transport_and_exchange_Transport_Extracellular_Biomas_9bb1db.json",
+   "path": "iAT_PLT_636/Transport_and_exchange_Transport_Extracellular_Biomas_9bb1db.json",
+   "reactions": 87,
+   "nodes": 472,
    "combined": false,
    "canvas": false
   },
@@ -69,17 +78,8 @@
    "name": "Cofactor and vitamin metabolism",
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iAT_PLT_636/Cofactor_and_vitamin_metabolism.json",
-   "reactions": 80,
-   "nodes": 503,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport, Extracellular; Intracellular source/sink; +3 more",
-   "file": "Transport_and_exchange_Transport_Extracellular_Intrac_703540.json",
-   "path": "iAT_PLT_636/Transport_and_exchange_Transport_Extracellular_Intrac_703540.json",
-   "reactions": 80,
-   "nodes": 425,
+   "reactions": 82,
+   "nodes": 475,
    "combined": false,
    "canvas": false
   },
@@ -88,16 +88,16 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iAT_PLT_636/Nucleotide_metabolism.json",
    "reactions": 66,
-   "nodes": 509,
+   "nodes": 417,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Glutamate; Glycine, Serine, and Threonine; Phenylalanine; Glutathione; Lysine; +2 more",
-   "file": "Amino_acid_metabolism_Glutamate_Glycine_Serine_and_Th_e5875c.json",
-   "path": "iAT_PLT_636/Amino_acid_metabolism_Glutamate_Glycine_Serine_and_Th_e5875c.json",
+   "name": "Amino acid metabolism: Glutamate; Glycine, Serine, and Threonine; Glutathione; Cysteine; Lysine; +2 more",
+   "file": "Amino_acid_metabolism_Glutamate_Glycine_Serine_and_Th_7184b3.json",
+   "path": "iAT_PLT_636/Amino_acid_metabolism_Glutamate_Glycine_Serine_and_Th_7184b3.json",
    "reactions": 60,
-   "nodes": 447,
+   "nodes": 425,
    "combined": false,
    "canvas": false
   },
@@ -106,7 +106,7 @@
    "file": "Lipid_metabolism_Fatty_acid_activation_Fatty_acid_oxi_dcc036.json",
    "path": "iAT_PLT_636/Lipid_metabolism_Fatty_acid_activation_Fatty_acid_oxi_dcc036.json",
    "reactions": 28,
-   "nodes": 264,
+   "nodes": 245,
    "combined": false,
    "canvas": false
   },
@@ -114,8 +114,8 @@
    "name": "Energy metabolism",
    "file": "Energy_metabolism.json",
    "path": "iAT_PLT_636/Energy_metabolism.json",
-   "reactions": 8,
-   "nodes": 47,
+   "reactions": 5,
+   "nodes": 38,
    "combined": false,
    "canvas": false
   }

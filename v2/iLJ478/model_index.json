@@ -7,16 +7,16 @@
    "file": "iLJ478_Canvas.json",
    "path": "iLJ478/iLJ478_Canvas.json",
    "reactions": 652,
-   "nodes": 4355,
+   "nodes": 4288,
    "combined": true,
    "canvas": true
   },
   {
-   "name": "Carbohydrate metabolism: Starch; Carbohydrate; Alternate Carbon; Glycolysis/Gluconeogenesis",
-   "file": "Carbohydrate_metabolism_Starch_Carbohydrate_Alternate_4c1b91.json",
-   "path": "iLJ478/Carbohydrate_metabolism_Starch_Carbohydrate_Alternate_4c1b91.json",
+   "name": "Carbohydrate metabolism: Starch; Carbohydrate; Glycolysis/Gluconeogenesis; Rhamnose; Aminosugar",
+   "file": "Carbohydrate_metabolism_Starch_Carbohydrate_Glycolysi_241f18.json",
+   "path": "iLJ478/Carbohydrate_metabolism_Starch_Carbohydrate_Glycolysi_241f18.json",
    "reactions": 120,
-   "nodes": 811,
+   "nodes": 805,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +25,7 @@
    "file": "Amino_acid_metabolism_tRNA_Methionine_Valine_Leucine_9b2fdb.json",
    "path": "iLJ478/Amino_acid_metabolism_tRNA_Methionine_Valine_Leucine_9b2fdb.json",
    "reactions": 119,
-   "nodes": 842,
+   "nodes": 823,
    "combined": false,
    "canvas": false
   },
@@ -34,16 +34,7 @@
    "file": "Transport_and_exchange.json",
    "path": "iLJ478/Transport_and_exchange.json",
    "reactions": 111,
-   "nodes": 579,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Carbohydrate metabolism: Pyruvate Met; Cellulose; Methylglyoxal Creatinine; Pentose Phosphate Pathway; +5 more",
-   "file": "Carbohydrate_metabolism_Pyruvate_Met_Cellulose_Methyl_cc5453.json",
-   "path": "iLJ478/Carbohydrate_metabolism_Pyruvate_Met_Cellulose_Methyl_cc5453.json",
-   "reactions": 73,
-   "nodes": 484,
+   "nodes": 590,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +43,16 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iLJ478/Nucleotide_metabolism.json",
    "reactions": 72,
-   "nodes": 599,
+   "nodes": 514,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Alternate Carbon; Cellulose; Pentose Phosphate Pathway; Pyruvate Met; +4 more",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_Cellulose_Pe_f4ef24.json",
+   "path": "iLJ478/Carbohydrate_metabolism_Alternate_Carbon_Cellulose_Pe_f4ef24.json",
+   "reactions": 65,
+   "nodes": 433,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iLJ478/Cofactor_and_vitamin_metabolism.json",
    "reactions": 51,
-   "nodes": 381,
+   "nodes": 348,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Lipid_metabolism.json",
    "path": "iLJ478/Lipid_metabolism.json",
    "reactions": 31,
-   "nodes": 430,
+   "nodes": 285,
    "combined": false,
    "canvas": false
   },
@@ -78,8 +78,8 @@
    "name": "Other metabolism",
    "file": "Other_metabolism.json",
    "path": "iLJ478/Other_metabolism.json",
-   "reactions": 20,
-   "nodes": 126,
+   "reactions": 28,
+   "nodes": 173,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +88,7 @@
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "iLJ478/Terpenoid_and_polyketide_metabolism.json",
    "reactions": 16,
-   "nodes": 93,
+   "nodes": 89,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +97,7 @@
    "file": "Energy_metabolism.json",
    "path": "iLJ478/Energy_metabolism.json",
    "reactions": 14,
-   "nodes": 83,
+   "nodes": 101,
    "combined": false,
    "canvas": false
   },

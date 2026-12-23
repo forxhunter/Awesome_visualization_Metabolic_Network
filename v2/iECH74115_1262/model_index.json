@@ -7,7 +7,7 @@
    "file": "iECH74115_1262_Canvas.json",
    "path": "iECH74115_1262/iECH74115_1262_Canvas.json",
    "reactions": 2694,
-   "nodes": 18177,
+   "nodes": 17123,
    "combined": true,
    "canvas": true
   },
@@ -16,16 +16,7 @@
    "file": "Carbohydrate_metabolism_Alternate_Carbon_Guanine_Malt_422a85.json",
    "path": "iECH74115_1262/Carbohydrate_metabolism_Alternate_Carbon_Guanine_Malt_422a85.json",
    "reactions": 120,
-   "nodes": 734,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Glycan metabolism: Cell Envelope Biosynthesis (glycans and cell-wall precursors; +1)",
-   "file": "Glycan_metabolism_Cell_Envelope_Biosynthesis_glycans_fdf099.json",
-   "path": "iECH74115_1262/Glycan_metabolism_Cell_Envelope_Biosynthesis_glycans_fdf099.json",
-   "reactions": 120,
-   "nodes": 1112,
+   "nodes": 740,
    "combined": false,
    "canvas": false
   },
@@ -34,7 +25,16 @@
    "file": "Nucleotide_metabolism_Nucleotide_Salvage_Pathway.json",
    "path": "iECH74115_1262/Nucleotide_metabolism_Nucleotide_Salvage_Pathway.json",
    "reactions": 120,
-   "nodes": 1079,
+   "nodes": 812,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Extracellular exchange (UMP C9H11N2O9P); +2 more",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Extracell_e23569.json",
+   "path": "iECH74115_1262/Transport_and_exchange_Biomass_and_exchange_Extracell_e23569.json",
+   "reactions": 120,
+   "nodes": 1004,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +43,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Xanthosine.json",
    "path": "iECH74115_1262/Transport_and_exchange_Extracellular_exchange_Xanthosine.json",
    "reactions": 120,
-   "nodes": 481,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +52,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "path": "iECH74115_1262/Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "reactions": 120,
-   "nodes": 485,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -70,25 +70,7 @@
    "file": "Transport_and_exchange_Inorganic_Ion_Transport_and_Me_a0f0b5.json",
    "path": "iECH74115_1262/Transport_and_exchange_Inorganic_Ion_Transport_and_Me_a0f0b5.json",
    "reactions": 120,
-   "nodes": 721,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport, Outer Membrane Porin",
-   "file": "Transport_and_exchange_Transport_Outer_Membrane_Porin.json",
-   "path": "iECH74115_1262/Transport_and_exchange_Transport_Outer_Membrane_Porin.json",
-   "reactions": 120,
-   "nodes": 706,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Carbohydrate metabolism: Alternate Carbon (Hydroxypyruvate reductase; +3); Glycolysis/Gluconeogenesis; +4 more",
-   "file": "Carbohydrate_metabolism_Alternate_Carbon_Hydroxypyruv_1f57b7.json",
-   "path": "iECH74115_1262/Carbohydrate_metabolism_Alternate_Carbon_Hydroxypyruv_1f57b7.json",
-   "reactions": 119,
-   "nodes": 981,
+   "nodes": 849,
    "combined": false,
    "canvas": false
   },
@@ -97,25 +79,25 @@
    "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_8523d1.json",
    "path": "iECH74115_1262/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_8523d1.json",
    "reactions": 119,
-   "nodes": 863,
+   "nodes": 856,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Arginine and Proline; Glycine and Serine; +1 more",
-   "file": "Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_939199.json",
-   "path": "iECH74115_1262/Amino_acid_metabolism_Arginine_and_Proline_Glycine_an_939199.json",
-   "reactions": 118,
-   "nodes": 1031,
+   "name": "Amino acid metabolism: Arginine and Proline; Tyrosine, Tryptophan, and Phenylalanine; +1 more",
+   "file": "Amino_acid_metabolism_Arginine_and_Proline_Tyrosine_T_c5d98a.json",
+   "path": "iECH74115_1262/Amino_acid_metabolism_Arginine_and_Proline_Tyrosine_T_c5d98a.json",
+   "reactions": 117,
+   "nodes": 788,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Biomass and exchange; Transport; Extracellular exchange (UMP C9H11N2O9P); +1 more",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_ba14d6.json",
-   "path": "iECH74115_1262/Transport_and_exchange_Biomass_and_exchange_Transport_ba14d6.json",
-   "reactions": 118,
-   "nodes": 926,
+   "name": "Amino acid metabolism: Threonine and Lysine; tRNA Charging; Methionine; Cysteine; +1 more",
+   "file": "Amino_acid_metabolism_Threonine_and_Lysine_tRNA_Charg_baf50b.json",
+   "path": "iECH74115_1262/Amino_acid_metabolism_Threonine_and_Lysine_tRNA_Charg_baf50b.json",
+   "reactions": 117,
+   "nodes": 834,
    "combined": false,
    "canvas": false
   },
@@ -124,16 +106,34 @@
    "file": "Carbohydrate_metabolism_Alternate_Carbon_D-Glucosamin_513108.json",
    "path": "iECH74115_1262/Carbohydrate_metabolism_Alternate_Carbon_D-Glucosamin_513108.json",
    "reactions": 117,
-   "nodes": 805,
+   "nodes": 713,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Glycan metabolism: Lipopolysaccharide Biosynthesis / Recycling; Murein Recycling; +2 more",
-   "file": "Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_155552.json",
-   "path": "iECH74115_1262/Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_155552.json",
+   "name": "Glycan metabolism: Cell Envelope Biosynthesis (glycans and cell-wall precursors); Other glycan",
+   "file": "Glycan_metabolism_Cell_Envelope_Biosynthesis_glycans_625a5e.json",
+   "path": "iECH74115_1262/Glycan_metabolism_Cell_Envelope_Biosynthesis_glycans_625a5e.json",
    "reactions": 117,
-   "nodes": 785,
+   "nodes": 861,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Transport, Outer Membrane Porin; Intracellular demand",
+   "file": "Transport_and_exchange_Transport_Outer_Membrane_Porin_6d637c.json",
+   "path": "iECH74115_1262/Transport_and_exchange_Transport_Outer_Membrane_Porin_6d637c.json",
+   "reactions": 117,
+   "nodes": 607,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Alternate Carbon (Hydroxypyruvate reductase; +3); Glycolysis/Gluconeogenesis; +4 more",
+   "file": "Carbohydrate_metabolism_Alternate_Carbon_Hydroxypyruv_1f57b7.json",
+   "path": "iECH74115_1262/Carbohydrate_metabolism_Alternate_Carbon_Hydroxypyruv_1f57b7.json",
+   "reactions": 116,
+   "nodes": 776,
    "combined": false,
    "canvas": false
   },
@@ -142,34 +142,25 @@
    "file": "Carbohydrate_metabolism_Alternate_Carbon_Transport_sy_ebce1f.json",
    "path": "iECH74115_1262/Carbohydrate_metabolism_Alternate_Carbon_Transport_sy_ebce1f.json",
    "reactions": 116,
-   "nodes": 781,
+   "nodes": 694,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Threonine and Lysine; tRNA Charging; Methionine; Cysteine; +1 more",
-   "file": "Amino_acid_metabolism_Threonine_and_Lysine_tRNA_Charg_baf50b.json",
-   "path": "iECH74115_1262/Amino_acid_metabolism_Threonine_and_Lysine_tRNA_Charg_baf50b.json",
-   "reactions": 115,
-   "nodes": 888,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Glycerophospholipid (lipids)",
-   "file": "Lipid_metabolism_Glycerophospholipid_lipids.json",
-   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_lipids.json",
-   "reactions": 114,
-   "nodes": 910,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport, Inner Membrane; Transport Outer Membrane Porin; Exchange; +2 more",
-   "file": "Transport_and_exchange_Transport_Inner_Membrane_Trans_105536.json",
-   "path": "iECH74115_1262/Transport_and_exchange_Transport_Inner_Membrane_Trans_105536.json",
+   "name": "Transport and exchange: Transport, Inner Membrane; Transport; Exchange; Transport Inner Membrane",
+   "file": "Transport_and_exchange_Transport_Inner_Membrane_Trans_55fc6b.json",
+   "path": "iECH74115_1262/Transport_and_exchange_Transport_Inner_Membrane_Trans_55fc6b.json",
    "reactions": 113,
-   "nodes": 736,
+   "nodes": 708,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Glycerophospholipid (CDP-1,2-didodecanoylglycerol; +2)",
+   "file": "Lipid_metabolism_Glycerophospholipid_CDP-1_2-didodeca_9a3440.json",
+   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_CDP-1_2-didodeca_9a3440.json",
+   "reactions": 112,
+   "nodes": 857,
    "combined": false,
    "canvas": false
   },
@@ -177,35 +168,44 @@
    "name": "Cofactor and vitamin metabolism: Cofactor and Prosthetic Group Biosynthesis (Isopentenyl diphosphate; L-aspartate oxidase Nmn; +2); +1 more",
    "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_92980e.json",
    "path": "iECH74115_1262/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_92980e.json",
-   "reactions": 108,
-   "nodes": 770,
+   "reactions": 110,
+   "nodes": 745,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Lipid metabolism: Glycerophospholipid (lipids); Other lipid",
-   "file": "Lipid_metabolism_Glycerophospholipid_lipids_Other_lipid.json",
-   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_lipids_Other_lipid.json",
-   "reactions": 107,
-   "nodes": 771,
+   "name": "Lipid metabolism: Glycerophospholipid (Glycerol; +1); Other lipid",
+   "file": "Lipid_metabolism_Glycerophospholipid_Glycerol_1_Other_lipid.json",
+   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_Glycerol_1_Other_lipid.json",
+   "reactions": 105,
+   "nodes": 743,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Lipid metabolism: Glycerophospholipid (lipids; Allantoin)",
-   "file": "Lipid_metabolism_Glycerophospholipid_lipids_Allantoin.json",
-   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_lipids_Allantoin.json",
-   "reactions": 98,
-   "nodes": 775,
+   "name": "Glycan metabolism: Lipopolysaccharide Biosynthesis / Recycling; +2 more",
+   "file": "Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_451da0.json",
+   "path": "iECH74115_1262/Glycan_metabolism_Lipopolysaccharide_Biosynthesis_Rec_451da0.json",
+   "reactions": 101,
+   "nodes": 656,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Lipid metabolism: Membrane Lipid; Glycerophospholipid (lipids)",
-   "file": "Lipid_metabolism_Membrane_Lipid_Glycerophospholipid_lipids.json",
-   "path": "iECH74115_1262/Lipid_metabolism_Membrane_Lipid_Glycerophospholipid_lipids.json",
-   "reactions": 84,
-   "nodes": 653,
+   "name": "Lipid metabolism: Glycerophospholipid (Choline C5H14NO; Cis-hexadec-9-enoyl; +1)",
+   "file": "Lipid_metabolism_Glycerophospholipid_Choline_C5H14NO_1d7bb4.json",
+   "path": "iECH74115_1262/Lipid_metabolism_Glycerophospholipid_Choline_C5H14NO_1d7bb4.json",
+   "reactions": 97,
+   "nodes": 681,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Membrane Lipid; Glycerophospholipid (Transport abc system Acyltransferase)",
+   "file": "Lipid_metabolism_Membrane_Lipid_Glycerophospholipid_T_0e378f.json",
+   "path": "iECH74115_1262/Lipid_metabolism_Membrane_Lipid_Glycerophospholipid_T_0e378f.json",
+   "reactions": 82,
+   "nodes": 529,
    "combined": false,
    "canvas": false
   },
@@ -213,8 +213,17 @@
    "name": "Energy metabolism",
    "file": "Energy_metabolism.json",
    "path": "iECH74115_1262/Energy_metabolism.json",
-   "reactions": 58,
-   "nodes": 378,
+   "reactions": 57,
+   "nodes": 427,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Glycan metabolism: Murein Recycling",
+   "file": "Glycan_metabolism_Murein_Recycling.json",
+   "path": "iECH74115_1262/Glycan_metabolism_Murein_Recycling.json",
+   "reactions": 45,
+   "nodes": 278,
    "combined": false,
    "canvas": false
   },
@@ -223,7 +232,7 @@
    "file": "Amino_acid_metabolism_Alanine_and_Aspartate_Histidine_ebf2ba.json",
    "path": "iECH74115_1262/Amino_acid_metabolism_Alanine_and_Aspartate_Histidine_ebf2ba.json",
    "reactions": 44,
-   "nodes": 326,
+   "nodes": 285,
    "combined": false,
    "canvas": false
   },
@@ -232,7 +241,7 @@
    "file": "Nucleotide_metabolism_Purine_and_Pyrimidine_Biosynthe_ff2c4f.json",
    "path": "iECH74115_1262/Nucleotide_metabolism_Purine_and_Pyrimidine_Biosynthe_ff2c4f.json",
    "reactions": 27,
-   "nodes": 196,
+   "nodes": 187,
    "combined": false,
    "canvas": false
   },
@@ -241,16 +250,7 @@
    "file": "Carbohydrate_metabolism_Anaplerotic_Reactions_Alterna_c4a70f.json",
    "path": "iECH74115_1262/Carbohydrate_metabolism_Anaplerotic_Reactions_Alterna_c4a70f.json",
    "reactions": 22,
-   "nodes": 149,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Glycan metabolism: Murein Biosynthesis",
-   "file": "Glycan_metabolism_Murein_Biosynthesis.json",
-   "path": "iECH74115_1262/Glycan_metabolism_Murein_Biosynthesis.json",
-   "reactions": 17,
-   "nodes": 126,
+   "nodes": 143,
    "combined": false,
    "canvas": false
   },

@@ -7,7 +7,7 @@
    "file": "iAB_RBC_283_Canvas.json",
    "path": "iAB_RBC_283/iAB_RBC_283_Canvas.json",
    "reactions": 469,
-   "nodes": 3296,
+   "nodes": 2800,
    "combined": true,
    "canvas": true
   },
@@ -16,7 +16,7 @@
    "file": "Carbohydrate_metabolism_Ascorbate_and_Aldarate_Pentos_be38c1.json",
    "path": "iAB_RBC_283/Carbohydrate_metabolism_Ascorbate_and_Aldarate_Pentos_be38c1.json",
    "reactions": 120,
-   "nodes": 742,
+   "nodes": 721,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +25,7 @@
    "file": "Transport_and_exchange.json",
    "path": "iAB_RBC_283/Transport_and_exchange.json",
    "reactions": 118,
-   "nodes": 523,
+   "nodes": 517,
    "combined": false,
    "canvas": false
   },
@@ -34,7 +34,7 @@
    "file": "Lipid_metabolism.json",
    "path": "iAB_RBC_283/Lipid_metabolism.json",
    "reactions": 93,
-   "nodes": 998,
+   "nodes": 716,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +43,7 @@
    "file": "Carbohydrate_metabolism_Inositol_Phosphate_Glycolysis_7044ef.json",
    "path": "iAB_RBC_283/Carbohydrate_metabolism_Inositol_Phosphate_Glycolysis_7044ef.json",
    "reactions": 85,
-   "nodes": 699,
+   "nodes": 566,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +52,7 @@
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iAB_RBC_283/Cofactor_and_vitamin_metabolism.json",
    "reactions": 28,
-   "nodes": 205,
+   "nodes": 187,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Amino_acid_metabolism.json",
    "path": "iAB_RBC_283/Amino_acid_metabolism.json",
    "reactions": 12,
-   "nodes": 81,
+   "nodes": 71,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iAB_RBC_283/Nucleotide_metabolism.json",
    "reactions": 11,
-   "nodes": 80,
+   "nodes": 72,
    "combined": false,
    "canvas": false
   },

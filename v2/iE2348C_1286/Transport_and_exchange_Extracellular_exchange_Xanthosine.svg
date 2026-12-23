@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-140.5 -212.2 2988.0 3312.7" width="2988" height="3313">
-<rect x="-140.5" y="-212.2" width="2988.0" height="3312.7" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-141.3 -225.7 2983.9 3327.0" width="2984" height="3327">
+<rect x="-141.3" y="-225.7" width="2983.9" height="3327.0" fill="#ffffff"/>
 <g stroke-linecap="round" fill="none">
 <line x1="140.0" y1="100.0" x2="140.0" y2="145.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="140.0" y1="145.0" x2="140.0" y2="175.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -190,8 +190,7 @@
 <line x1="2100.0" y1="1375.0" x2="2100.0" y2="1405.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="2405.0" y1="1345.0" x2="2405.0" y2="1375.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="2405.0" y1="1375.0" x2="2405.0" y2="1405.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="2380.0" y1="1300.0" x2="2405.0" y2="1300.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="2405.0" y1="1300.0" x2="2405.0" y2="1345.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="2380.0" y1="1300.0" x2="2405.0" y2="1345.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="140.0" y1="1500.0" x2="140.0" y2="1545.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="140.0" y1="1545.0" x2="140.0" y2="1575.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="140.0" y1="1575.0" x2="140.0" y2="1605.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -845,7 +844,6 @@
 <circle cx="1300.0" cy="2775.0" r="11.0" fill="#3a7bd5"/>
 <circle cx="1300.0" cy="2745.0" r="6.0" fill="#7f8c99"/>
 <circle cx="1300.0" cy="2805.0" r="6.0" fill="#7f8c99"/>
-<circle cx="2405.0" cy="1300.0" r="6.0" fill="#7f8c99"/>
 </g>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="454.7" y="300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">23camp</text>
@@ -935,7 +933,7 @@
 <text x="1034.7" y="1700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">meoh</text>
 <text x="1314.7" y="1700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">nac</text>
 <text x="1594.7" y="1700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">nmn</text>
-<text x="2287.9" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdca</text>
+<text x="2414.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdca</text>
 <text x="174.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">ocdcea</text>
 <text x="1114.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">octa</text>
 <text x="1294.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">orot</text>
@@ -1039,7 +1037,7 @@
 <text x="1577.8" y="1575.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_adocbl_e</text>
 <text x="1857.8" y="1575.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ala_B_e</text>
 <text x="2137.8" y="1575.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbi_e</text>
-<text x="2201.2" y="1425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbl1_e</text>
+<text x="2207.1" y="1425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cbl1_e</text>
 <text x="177.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_dxyl_e</text>
 <text x="457.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_for_e</text>
 <text x="747.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_lipoate_e</text>
@@ -1088,7 +1086,7 @@
 <text x="757.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_enter_e</text>
 <text x="1037.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ethso3_e</text>
 <text x="1337.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_fe3dhbzs_e</text>
-<text x="37.0" y="7.6" font-size="67.8" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (Xanthosine)</text>
+<text x="37.0" y="1.2" font-size="78.0" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (Xanthosine)</text>
 <text x="37.0" y="2908.0" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
 </g>
 </svg>

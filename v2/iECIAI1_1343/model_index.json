@@ -7,7 +7,7 @@
    "file": "iECIAI1_1343_Canvas.json",
    "path": "iECIAI1_1343/iECIAI1_1343_Canvas.json",
    "reactions": 2765,
-   "nodes": 19305,
+   "nodes": 17389,
    "combined": true,
    "canvas": true
   },
@@ -16,34 +16,25 @@
    "file": "Amino_acid_metabolism_Arginine_and_proline_Tyrosine_A_08eb3e.json",
    "path": "iECIAI1_1343/Amino_acid_metabolism_Arginine_and_proline_Tyrosine_A_08eb3e.json",
    "reactions": 120,
-   "nodes": 908,
+   "nodes": 846,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Amino sugar and nucleotide sugar; Biosynthesis of various nucleotide sugars; +6 more",
-   "file": "Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_5bfa10.json",
-   "path": "iECIAI1_1343/Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_5bfa10.json",
+   "name": "Carbohydrate metabolism: Starch and sucrose; Galactose; Pentose phosphate pathway; Pyruvate",
+   "file": "Carbohydrate_metabolism_Starch_and_sucrose_Galactose_54060c.json",
+   "path": "iECIAI1_1343/Carbohydrate_metabolism_Starch_and_sucrose_Galactose_54060c.json",
    "reactions": 120,
-   "nodes": 842,
+   "nodes": 864,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Galactose; Starch and sucrose; Pentose phosphate pathway; Pyruvate",
-   "file": "Carbohydrate_metabolism_Galactose_Starch_and_sucrose_66f3a5.json",
-   "path": "iECIAI1_1343/Carbohydrate_metabolism_Galactose_Starch_and_sucrose_66f3a5.json",
+   "name": "Cofactor and vitamin metabolism: Porphyrin; Ubiquinone and other terpenoid-quinone biosynthesis; +4 more",
+   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
+   "path": "iECIAI1_1343/Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
    "reactions": 120,
-   "nodes": 1072,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Porphyrin; Ubiquinone and other terpenoid-quinone biosynthesis; +3 more",
-   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a234fc.json",
-   "path": "iECIAI1_1343/Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a234fc.json",
-   "reactions": 120,
-   "nodes": 834,
+   "nodes": 817,
    "combined": false,
    "canvas": false
   },
@@ -52,16 +43,7 @@
    "file": "Transport_and_exchange_Acetate_transport.json",
    "path": "iECIAI1_1343/Transport_and_exchange_Acetate_transport.json",
    "reactions": 120,
-   "nodes": 704,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; Transport symport; +2 more",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_9d2489.json",
-   "path": "iECIAI1_1343/Transport_and_exchange_Biomass_and_exchange_Transport_9d2489.json",
-   "reactions": 120,
-   "nodes": 1041,
+   "nodes": 719,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +61,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "path": "iECIAI1_1343/Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "reactions": 120,
-   "nodes": 488,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -93,11 +75,20 @@
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Lysophospholipase Acyltransferase (Hexadecenoate); Cellobiose transport; +1 more",
-   "file": "Transport_and_exchange_Lysophospholipase_Acyltransfer_98b2a9.json",
-   "path": "iECIAI1_1343/Transport_and_exchange_Lysophospholipase_Acyltransfer_98b2a9.json",
+   "name": "Transport and exchange: Lysophospholipase Acyltransferase (Hexadecenoate); Intracellular demand",
+   "file": "Transport_and_exchange_Lysophospholipase_Acyltransfer_afa507.json",
+   "path": "iECIAI1_1343/Transport_and_exchange_Lysophospholipase_Acyltransfer_afa507.json",
    "reactions": 120,
-   "nodes": 1297,
+   "nodes": 841,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Salmochelin-s fe-iii transport; Crotonobetaine transport; D-gluconate transport; +7 more",
+   "file": "Transport_and_exchange_Salmochelin-s_fe-iii_transport_53a6ba.json",
+   "path": "iECIAI1_1343/Transport_and_exchange_Salmochelin-s_fe-iii_transport_53a6ba.json",
+   "reactions": 120,
+   "nodes": 784,
    "combined": false,
    "canvas": false
   },
@@ -106,25 +97,7 @@
    "file": "Amino_acid_metabolism_Cysteine_and_methionine_Phenyla_40ee08.json",
    "path": "iECIAI1_1343/Amino_acid_metabolism_Cysteine_and_methionine_Phenyla_40ee08.json",
    "reactions": 119,
-   "nodes": 849,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Iii Secretion; Glycolate; Crotonobetaine transport; D-gluconate transport; +1 more",
-   "file": "Transport_and_exchange_Iii_Secretion_Glycolate_Croton_7d9eb8.json",
-   "path": "iECIAI1_1343/Transport_and_exchange_Iii_Secretion_Glycolate_Croton_7d9eb8.json",
-   "reactions": 119,
-   "nodes": 918,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Carbohydrate metabolism: Pentose and glucuronate interconversions; Glycolysis / Gluconeogenesis; +1 more",
-   "file": "Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
-   "path": "iECIAI1_1343/Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
-   "reactions": 118,
-   "nodes": 940,
+   "nodes": 799,
    "combined": false,
    "canvas": false
   },
@@ -132,17 +105,44 @@
    "name": "Transport and exchange: Lysophospholipase Acyltransferase (Octadecenoate); Guanine dinucleotide synthase",
    "file": "Transport_and_exchange_Lysophospholipase_Acyltransfer_2700ba.json",
    "path": "iECIAI1_1343/Transport_and_exchange_Lysophospholipase_Acyltransfer_2700ba.json",
-   "reactions": 118,
-   "nodes": 1235,
+   "reactions": 119,
+   "nodes": 850,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Salmochelin-s fe-iii transport",
-   "file": "Transport_and_exchange_Salmochelin-s_fe-iii_transport.json",
-   "path": "iECIAI1_1343/Transport_and_exchange_Salmochelin-s_fe-iii_transport.json",
+   "name": "Transport and exchange: Ammonium transport",
+   "file": "Transport_and_exchange_Ammonium_transport.json",
+   "path": "iECIAI1_1343/Transport_and_exchange_Ammonium_transport.json",
    "reactions": 118,
-   "nodes": 732,
+   "nodes": 768,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Iii Secretion; Transport abc system Core; Cellobiose transport",
+   "file": "Transport_and_exchange_Iii_Secretion_Transport_abc_sy_732573.json",
+   "path": "iECIAI1_1343/Transport_and_exchange_Iii_Secretion_Transport_abc_sy_732573.json",
+   "reactions": 118,
+   "nodes": 832,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Pentose and glucuronate interconversions; Glycolysis / Gluconeogenesis; +1 more",
+   "file": "Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
+   "path": "iECIAI1_1343/Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
+   "reactions": 117,
+   "nodes": 700,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Transport symport; +2 more",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Transport_9d2489.json",
+   "path": "iECIAI1_1343/Transport_and_exchange_Biomass_and_exchange_Transport_9d2489.json",
+   "reactions": 116,
+   "nodes": 965,
    "combined": false,
    "canvas": false
   },
@@ -151,7 +151,16 @@
    "file": "Amino_acid_metabolism_D-alanine_transport_Glycine_ser_914206.json",
    "path": "iECIAI1_1343/Amino_acid_metabolism_D-alanine_transport_Glycine_ser_914206.json",
    "reactions": 115,
-   "nodes": 829,
+   "nodes": 756,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Amino sugar and nucleotide sugar; Biosynthesis of various nucleotide sugars; +5 more",
+   "file": "Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_c887dd.json",
+   "path": "iECIAI1_1343/Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_c887dd.json",
+   "reactions": 115,
+   "nodes": 719,
    "combined": false,
    "canvas": false
   },
@@ -159,8 +168,8 @@
    "name": "Nucleotide metabolism: Purine",
    "file": "Nucleotide_metabolism_Purine.json",
    "path": "iECIAI1_1343/Nucleotide_metabolism_Purine.json",
-   "reactions": 113,
-   "nodes": 1292,
+   "reactions": 115,
+   "nodes": 773,
    "combined": false,
    "canvas": false
   },
@@ -169,7 +178,7 @@
    "file": "Lipid_metabolism_Glycerophospholipid.json",
    "path": "iECIAI1_1343/Lipid_metabolism_Glycerophospholipid.json",
    "reactions": 103,
-   "nodes": 714,
+   "nodes": 637,
    "combined": false,
    "canvas": false
   },
@@ -178,7 +187,7 @@
    "file": "Lipid_metabolism_Fatty_acid_biosynthesis_Fatty_acid_e_4375a3.json",
    "path": "iECIAI1_1343/Lipid_metabolism_Fatty_acid_biosynthesis_Fatty_acid_e_4375a3.json",
    "reactions": 101,
-   "nodes": 994,
+   "nodes": 623,
    "combined": false,
    "canvas": false
   },
@@ -187,25 +196,7 @@
    "file": "Amino_acid_metabolism_Lysine_biosynthesis_Glutathione_1d6f15.json",
    "path": "iECIAI1_1343/Amino_acid_metabolism_Lysine_biosynthesis_Glutathione_1d6f15.json",
    "reactions": 89,
-   "nodes": 590,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Glycan metabolism",
-   "file": "Glycan_metabolism.json",
-   "path": "iECIAI1_1343/Glycan_metabolism.json",
-   "reactions": 86,
-   "nodes": 580,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Nucleotide metabolism: Pyrimidine; Ribonucleoside-triphosphate reductase",
-   "file": "Nucleotide_metabolism_Pyrimidine_Ribonucleoside-triph_a6058b.json",
-   "path": "iECIAI1_1343/Nucleotide_metabolism_Pyrimidine_Ribonucleoside-triph_a6058b.json",
-   "reactions": 86,
-   "nodes": 647,
+   "nodes": 548,
    "combined": false,
    "canvas": false
   },
@@ -214,16 +205,25 @@
    "file": "Energy_metabolism.json",
    "path": "iECIAI1_1343/Energy_metabolism.json",
    "reactions": 85,
-   "nodes": 662,
+   "nodes": 621,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Cofactor and vitamin metabolism: Riboflavin; Thiamine; Biotin; One carbon pool by folate; +2 more",
-   "file": "Cofactor_and_vitamin_metabolism_Riboflavin_Thiamine_B_c15439.json",
-   "path": "iECIAI1_1343/Cofactor_and_vitamin_metabolism_Riboflavin_Thiamine_B_c15439.json",
-   "reactions": 56,
-   "nodes": 366,
+   "name": "Nucleotide metabolism: Pyrimidine",
+   "file": "Nucleotide_metabolism_Pyrimidine.json",
+   "path": "iECIAI1_1343/Nucleotide_metabolism_Pyrimidine.json",
+   "reactions": 72,
+   "nodes": 484,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Riboflavin; Thiamine; Biotin; One carbon pool by folate; +1 more",
+   "file": "Cofactor_and_vitamin_metabolism_Riboflavin_Thiamine_B_259e5d.json",
+   "path": "iECIAI1_1343/Cofactor_and_vitamin_metabolism_Riboflavin_Thiamine_B_259e5d.json",
+   "reactions": 55,
+   "nodes": 355,
    "combined": false,
    "canvas": false
   },
@@ -232,34 +232,25 @@
    "file": "Lipid_metabolism_Fatty_acid_degradation_Glycerolipid.json",
    "path": "iECIAI1_1343/Lipid_metabolism_Fatty_acid_degradation_Glycerolipid.json",
    "reactions": 52,
-   "nodes": 347,
+   "nodes": 339,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Putrescine; Alpha-d-mannosyl d-glycerate transport; +3 more",
-   "file": "Transport_and_exchange_Putrescine_Alpha-d-mannosyl_d-_97fcee.json",
-   "path": "iECIAI1_1343/Transport_and_exchange_Putrescine_Alpha-d-mannosyl_d-_97fcee.json",
-   "reactions": 45,
-   "nodes": 321,
+   "name": "Glycan metabolism",
+   "file": "Glycan_metabolism.json",
+   "path": "iECIAI1_1343/Glycan_metabolism.json",
+   "reactions": 31,
+   "nodes": 198,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism: Ascorbate and aldarate; D-galactose transport",
-   "file": "Carbohydrate_metabolism_Ascorbate_and_aldarate_D-gala_d0e316.json",
-   "path": "iECIAI1_1343/Carbohydrate_metabolism_Ascorbate_and_aldarate_D-gala_d0e316.json",
-   "reactions": 17,
-   "nodes": 110,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Secondary metabolite biosynthesis",
-   "file": "Secondary_metabolite_biosynthesis.json",
-   "path": "iECIAI1_1343/Secondary_metabolite_biosynthesis.json",
-   "reactions": 11,
-   "nodes": 63,
+   "name": "Carbohydrate metabolism: Ascorbate and aldarate; D-galactose transport; Udp-d-glucuronate D-glucuronate",
+   "file": "Carbohydrate_metabolism_Ascorbate_and_aldarate_D-gala_986e5b.json",
+   "path": "iECIAI1_1343/Carbohydrate_metabolism_Ascorbate_and_aldarate_D-gala_986e5b.json",
+   "reactions": 23,
+   "nodes": 137,
    "combined": false,
    "canvas": false
   },
@@ -267,8 +258,8 @@
    "name": "Terpenoid and polyketide metabolism",
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "iECIAI1_1343/Terpenoid_and_polyketide_metabolism.json",
-   "reactions": 8,
-   "nodes": 47,
+   "reactions": 12,
+   "nodes": 80,
    "combined": false,
    "canvas": false
   },
@@ -277,7 +268,16 @@
    "file": "Other_metabolism.json",
    "path": "iECIAI1_1343/Other_metabolism.json",
    "reactions": 6,
-   "nodes": 41,
+   "nodes": 37,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Secondary metabolite biosynthesis",
+   "file": "Secondary_metabolite_biosynthesis.json",
+   "path": "iECIAI1_1343/Secondary_metabolite_biosynthesis.json",
+   "reactions": 4,
+   "nodes": 19,
    "combined": false,
    "canvas": false
   }

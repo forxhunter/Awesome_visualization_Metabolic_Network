@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-612.6 -329.1 3688.5 3583.9" width="3689" height="3584">
-<rect x="-612.6" y="-329.1" width="3688.5" height="3583.9" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-520.4 -336.9 3570.5 3579.8" width="3571" height="3580">
+<rect x="-520.4" y="-336.9" width="3570.5" height="3579.8" fill="#ffffff"/>
 <g stroke-linecap="round" fill="none">
 <line x1="160.0" y1="100.0" x2="160.0" y2="55.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="160.0" y1="55.0" x2="160.0" y2="25.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -173,7 +173,7 @@
 <line x1="1640.0" y1="1300.0" x2="1640.0" y2="1255.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1640.0" y1="1255.0" x2="1640.0" y2="1225.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1640.0" y1="1225.0" x2="1640.0" y2="1195.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1980.0" y1="1300.0" x2="1980.0" y2="1255.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="1980.0" y1="1300.0" x2="1980.0" y2="1255.0" stroke="#9aa6b2" stroke-width="3.0"/>
 <line x1="1980.0" y1="1255.0" x2="1980.0" y2="1225.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1980.0" y1="1225.0" x2="1980.0" y2="1195.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="2270.0" y1="1300.0" x2="2270.0" y2="1255.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -293,7 +293,7 @@
 <line x1="720.0" y1="2300.0" x2="720.0" y2="2255.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="720.0" y1="2255.0" x2="720.0" y2="2225.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="720.0" y1="2225.0" x2="720.0" y2="2195.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1000.0" y1="2300.0" x2="1000.0" y2="2255.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="1000.0" y1="2300.0" x2="1000.0" y2="2255.0" stroke="#9aa6b2" stroke-width="3.0"/>
 <line x1="1000.0" y1="2255.0" x2="1000.0" y2="2225.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1000.0" y1="2225.0" x2="1000.0" y2="2195.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1280.0" y1="2300.0" x2="1280.0" y2="2255.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -420,7 +420,7 @@
 <path d="M1000.0 1270.0 L984.0 1224.0 L1016.0 1224.0 Z" fill="#2f3b47"/>
 <path d="M1300.0 1270.0 L1284.0 1224.0 L1316.0 1224.0 Z" fill="#2f3b47"/>
 <path d="M1640.0 1270.0 L1624.0 1224.0 L1656.0 1224.0 Z" fill="#2f3b47"/>
-<path d="M1980.0 1270.0 L1964.0 1224.0 L1996.0 1224.0 Z" fill="#2f3b47"/>
+<path d="M1980.0 1284.0 L1969.5 1254.0 L1990.5 1254.0 Z" fill="#9aa6b2"/>
 <path d="M2270.0 1270.0 L2254.0 1224.0 L2286.0 1224.0 Z" fill="#2f3b47"/>
 <path d="M2560.0 1270.0 L2544.0 1224.0 L2576.0 1224.0 Z" fill="#2f3b47"/>
 <path d="M200.0 1470.0 L184.0 1424.0 L216.0 1424.0 Z" fill="#2f3b47"/>
@@ -460,7 +460,7 @@
 <path d="M140.0 2270.0 L124.0 2224.0 L156.0 2224.0 Z" fill="#2f3b47"/>
 <path d="M430.0 2270.0 L414.0 2224.0 L446.0 2224.0 Z" fill="#2f3b47"/>
 <path d="M720.0 2270.0 L704.0 2224.0 L736.0 2224.0 Z" fill="#2f3b47"/>
-<path d="M1000.0 2270.0 L984.0 2224.0 L1016.0 2224.0 Z" fill="#2f3b47"/>
+<path d="M1000.0 2284.0 L989.5 2254.0 L1010.5 2254.0 Z" fill="#9aa6b2"/>
 <path d="M1280.0 2270.0 L1264.0 2224.0 L1296.0 2224.0 Z" fill="#2f3b47"/>
 <path d="M1560.0 2270.0 L1544.0 2224.0 L1576.0 2224.0 Z" fill="#2f3b47"/>
 <path d="M1840.0 2270.0 L1824.0 2224.0 L1856.0 2224.0 Z" fill="#2f3b47"/>
@@ -550,7 +550,7 @@
 <circle cx="1000.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="1300.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="1640.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
-<circle cx="1980.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
+<circle cx="1980.0" cy="1300.0" r="16.0" fill="#c8d2dc" stroke="#6b7885" stroke-width="2"/>
 <circle cx="2270.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="2560.0" cy="1300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="200.0" cy="1500.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
@@ -591,7 +591,7 @@
 <circle cx="140.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="430.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="720.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
-<circle cx="1000.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
+<circle cx="1000.0" cy="2300.0" r="16.0" fill="#c8d2dc" stroke="#6b7885" stroke-width="2"/>
 <circle cx="1280.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="1560.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
 <circle cx="1840.0" cy="2300.0" r="30.0" fill="#e8833a" stroke="#2f3b47" stroke-width="2"/>
@@ -1001,11 +1001,11 @@
 <text x="834.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">Coproporphyrin I</text>
 <text x="1114.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">Coproporphyrin Iii</text>
 <text x="1394.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">9-cis-retinoate</text>
-<text x="1525.2" y="947.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">7,8-Dihydrobiopterin</text>
+<text x="1674.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">7,8-Dihydrobiopterin</text>
 <text x="1964.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">Dihydroneopterin</text>
-<text x="1577.9" y="2547.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">3-Keto-beta-D-galactose</text>
-<text x="2103.7" y="947.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">Uroporphyrinogen I(8-)</text>
-<text x="1867.9" y="2547.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">(GlcNAc)7 (Man)3 (Asn)1</text>
+<text x="1447.7" y="2500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">3-Keto-beta-D-galactose</text>
+<text x="2264.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">Uroporphyrinogen I(8-)</text>
+<text x="1884.0" y="2547.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">(GlcNAc)7 (Man)3 (Asn)1</text>
 <text x="2574.7" y="900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">T4hcinnm</text>
 <text x="2314.7" y="2500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">acgal</text>
 <text x="554.7" y="2700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">acgalfucgalacgalfuc12gal14acglcgalgluside-hs</text>
@@ -1032,7 +1032,7 @@
 <text x="1034.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">coumarin</text>
 <text x="1334.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">cpppg1</text>
 <text x="1674.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">debrisoquine</text>
-<text x="2014.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dhbpt</text>
+<text x="2014.7" y="1300.0" font-size="19.8" fill="#6b7885" dominant-baseline="middle">dhbpt</text>
 <text x="2304.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dhdascb</text>
 <text x="2594.7" y="1300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dhf</text>
 <text x="234.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dmantipyrine</text>
@@ -1042,7 +1042,7 @@
 <text x="1614.7" y="1500.0" font-size="19.8" fill="#6b7885" dominant-baseline="middle">fmn</text>
 <text x="1894.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">fol</text>
 <text x="2174.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">glcr</text>
-<text x="1434.7" y="2500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">gtocophe</text>
+<text x="1276.3" y="2500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">gtocophe</text>
 <text x="2484.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">hcoumarin</text>
 <text x="224.7" y="1700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">hnifedipine</text>
 <text x="554.7" y="1700.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">hretn</text>
@@ -1073,7 +1073,7 @@
 <text x="174.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">retn</text>
 <text x="464.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">retnglc</text>
 <text x="754.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">taxol</text>
-<text x="1034.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">thbpt</text>
+<text x="1034.7" y="2300.0" font-size="19.8" fill="#6b7885" dominant-baseline="middle">thbpt</text>
 <text x="1314.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">thf</text>
 <text x="1594.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">thm</text>
 <text x="1874.7" y="2300.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">thmmp</text>
@@ -1196,16 +1196,16 @@
 <text x="1747.8" y="2425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_HC01440_e</text>
 <text x="2037.8" y="2425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_M01870_e</text>
 <text x="2317.8" y="2425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgal_e</text>
-<text x="-285.2" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgalfucgalacgalfuc12gal14acglcgalgluside_hs_e</text>
-<text x="720.9" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgalfucgalacgalfucgalacglcgal14acglcgalgluside_hs_e</text>
+<text x="-204.9" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgalfucgalacgalfuc12gal14acglcgalgluside_hs_e</text>
+<text x="817.2" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgalfucgalacgalfucgalacglcgal14acglcgalgluside_hs_e</text>
 <text x="2597.8" y="2425.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acgam_e</text>
-<text x="-200.3" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acnacngal14acglcgalgluside_hs_e</text>
-<text x="511.4" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acngalacglcgal14acglcgalgluside_hs_e</text>
+<text x="-159.8" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acnacngal14acglcgalgluside_hs_e</text>
+<text x="568.7" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_acngalacglcgal14acglcgalgluside_hs_e</text>
 <text x="2387.8" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cmpacna_e</text>
 <text x="2677.8" y="2625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_core4_e</text>
 <text x="1757.8" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_core5_e</text>
 <text x="2037.8" y="2825.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_core7_e</text>
-<text x="-415.0" y="-93.2" font-size="61.2" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (cofactors and vitamins)</text>
-<text x="-415.0" y="3042.2" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
+<text x="-328.6" y="-100.1" font-size="72.0" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (cofactors and vitamins)</text>
+<text x="-328.6" y="3036.2" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
 </g>
 </svg>

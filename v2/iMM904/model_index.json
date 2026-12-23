@@ -7,9 +7,27 @@
    "file": "iMM904_Canvas.json",
    "path": "iMM904/iMM904_Canvas.json",
    "reactions": 1577,
-   "nodes": 11590,
+   "nodes": 10611,
    "combined": true,
    "canvas": true
+  },
+  {
+   "name": "Nucleotide metabolism",
+   "file": "Nucleotide_metabolism.json",
+   "path": "iMM904/Nucleotide_metabolism.json",
+   "reactions": 120,
+   "nodes": 850,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Complex Alcohol; +1 more",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Complex_A_369ee6.json",
+   "path": "iMM904/Transport_and_exchange_Biomass_and_exchange_Complex_A_369ee6.json",
+   "reactions": 120,
+   "nodes": 901,
+   "combined": false,
+   "canvas": false
   },
   {
    "name": "Transport and exchange: Extracellular exchange (amino acids and peptides / lipids)",
@@ -21,20 +39,11 @@
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport Peroxisomal; Complex Alcohol; Arabinose",
-   "file": "Transport_and_exchange_Transport_Peroxisomal_Complex_89efe6.json",
-   "path": "iMM904/Transport_and_exchange_Transport_Peroxisomal_Complex_89efe6.json",
-   "reactions": 120,
-   "nodes": 712,
-   "combined": false,
-   "canvas": false
-  },
-  {
    "name": "Carbohydrate metabolism: Alternate Carbon; Pyruvate; GlycolysisGluconeogenesis; Citric Acid Cycle; +1 more",
    "file": "Carbohydrate_metabolism_Alternate_Carbon_Pyruvate_Gly_49c3f2.json",
    "path": "iMM904/Carbohydrate_metabolism_Alternate_Carbon_Pyruvate_Gly_49c3f2.json",
    "reactions": 118,
-   "nodes": 940,
+   "nodes": 859,
    "combined": false,
    "canvas": false
   },
@@ -43,25 +52,16 @@
    "file": "Cofactor_and_vitamin_metabolism_Folate_Pantothenate_a_a9cffd.json",
    "path": "iMM904/Cofactor_and_vitamin_metabolism_Folate_Pantothenate_a_a9cffd.json",
    "reactions": 118,
-   "nodes": 951,
+   "nodes": 809,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Nucleotide metabolism",
-   "file": "Nucleotide_metabolism.json",
-   "path": "iMM904/Nucleotide_metabolism.json",
+   "name": "Transport and exchange: Transport Peroxisomal; Extracellular exchange (Thiamine diphosphate); +1 more",
+   "file": "Transport_and_exchange_Transport_Peroxisomal_Extracel_c8f543.json",
+   "path": "iMM904/Transport_and_exchange_Transport_Peroxisomal_Extracel_c8f543.json",
    "reactions": 118,
-   "nodes": 908,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; Extracellular exchange (Thiamine diphosphate); +1 more",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Extracell_ac6ee7.json",
-   "path": "iMM904/Transport_and_exchange_Biomass_and_exchange_Extracell_ac6ee7.json",
-   "reactions": 118,
-   "nodes": 729,
+   "nodes": 615,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Biosynthesis_Phospholipid_4f4346.json",
    "path": "iMM904/Lipid_metabolism_Fatty_Acid_Biosynthesis_Phospholipid_4f4346.json",
    "reactions": 117,
-   "nodes": 1572,
+   "nodes": 997,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +79,7 @@
    "file": "Lipid_metabolism_Sphingolipid_Sterol.json",
    "path": "iMM904/Lipid_metabolism_Sphingolipid_Sterol.json",
    "reactions": 117,
-   "nodes": 1350,
+   "nodes": 971,
    "combined": false,
    "canvas": false
   },
@@ -88,7 +88,7 @@
    "file": "Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_7c9736.json",
    "path": "iMM904/Amino_acid_metabolism_Tyrosine_Tryptophan_and_Phenyla_7c9736.json",
    "reactions": 116,
-   "nodes": 879,
+   "nodes": 840,
    "combined": false,
    "canvas": false
   },
@@ -97,25 +97,25 @@
    "file": "Transport_and_exchange_Transport_Vacuolar_Transport_N_87becb.json",
    "path": "iMM904/Transport_and_exchange_Transport_Vacuolar_Transport_N_87becb.json",
    "reactions": 116,
-   "nodes": 703,
+   "nodes": 695,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Arginine and Proline; Threonine and Lysine; Glycine and Serine; Glutamate",
-   "file": "Amino_acid_metabolism_Arginine_and_Proline_Threonine_4a457a.json",
-   "path": "iMM904/Amino_acid_metabolism_Arginine_and_Proline_Threonine_4a457a.json",
-   "reactions": 109,
-   "nodes": 794,
+   "name": "Amino acid metabolism: Arginine and Proline; Threonine and Lysine; Glycine and Serine; Methionine",
+   "file": "Amino_acid_metabolism_Arginine_and_Proline_Threonine_e1676c.json",
+   "path": "iMM904/Amino_acid_metabolism_Arginine_and_Proline_Threonine_e1676c.json",
+   "reactions": 110,
+   "nodes": 752,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Methionine; Histidine; Alanine and Aspartate; Other Amino Acid; Cysteine",
-   "file": "Amino_acid_metabolism_Methionine_Histidine_Alanine_an_96768d.json",
-   "path": "iMM904/Amino_acid_metabolism_Methionine_Histidine_Alanine_an_96768d.json",
+   "name": "Amino acid metabolism: Glutamate; Histidine; Alanine and Aspartate; Other Amino Acid; Cysteine",
+   "file": "Amino_acid_metabolism_Glutamate_Histidine_Alanine_and_854ae0.json",
+   "path": "iMM904/Amino_acid_metabolism_Glutamate_Histidine_Alanine_and_854ae0.json",
    "reactions": 87,
-   "nodes": 577,
+   "nodes": 593,
    "combined": false,
    "canvas": false
   },
@@ -124,7 +124,7 @@
    "file": "Lipid_metabolism_Fatty_Acid_Degradation_Glycerolipid_b21885.json",
    "path": "iMM904/Lipid_metabolism_Fatty_Acid_Degradation_Glycerolipid_b21885.json",
    "reactions": 72,
-   "nodes": 744,
+   "nodes": 589,
    "combined": false,
    "canvas": false
   },
@@ -133,16 +133,16 @@
    "file": "Carbohydrate_metabolism_Galactose_Pentose_Phosphate_P_aa340e.json",
    "path": "iMM904/Carbohydrate_metabolism_Galactose_Pentose_Phosphate_P_aa340e.json",
    "reactions": 43,
-   "nodes": 281,
+   "nodes": 282,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport Endoplasmic Reticular; Transport Golgi Apparatus; +1 more",
-   "file": "Transport_and_exchange_Transport_Endoplasmic_Reticula_40442d.json",
-   "path": "iMM904/Transport_and_exchange_Transport_Endoplasmic_Reticula_40442d.json",
-   "reactions": 33,
-   "nodes": 192,
+   "name": "Transport and exchange: Transport Endoplasmic Reticular; Transport Golgi Apparatus; Arabinose",
+   "file": "Transport_and_exchange_Transport_Endoplasmic_Reticula_a1e7c4.json",
+   "path": "iMM904/Transport_and_exchange_Transport_Endoplasmic_Reticula_a1e7c4.json",
+   "reactions": 31,
+   "nodes": 160,
    "combined": false,
    "canvas": false
   },
@@ -151,7 +151,7 @@
    "file": "Cofactor_and_vitamin_metabolism_Porphyrin_and_Chlorop_b823a5.json",
    "path": "iMM904/Cofactor_and_vitamin_metabolism_Porphyrin_and_Chlorop_b823a5.json",
    "reactions": 26,
-   "nodes": 203,
+   "nodes": 169,
    "combined": false,
    "canvas": false
   },
@@ -160,7 +160,7 @@
    "file": "Energy_metabolism.json",
    "path": "iMM904/Energy_metabolism.json",
    "reactions": 15,
-   "nodes": 89,
+   "nodes": 105,
    "combined": false,
    "canvas": false
   },
@@ -177,8 +177,8 @@
    "name": "Other metabolism",
    "file": "Other_metabolism.json",
    "path": "iMM904/Other_metabolism.json",
-   "reactions": 7,
-   "nodes": 42,
+   "reactions": 6,
+   "nodes": 35,
    "combined": false,
    "canvas": false
   }

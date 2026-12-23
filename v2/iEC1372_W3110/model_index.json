@@ -7,43 +7,16 @@
    "file": "iEC1372_W3110_Canvas.json",
    "path": "iEC1372_W3110/iEC1372_W3110_Canvas.json",
    "reactions": 2758,
-   "nodes": 19247,
+   "nodes": 17620,
    "combined": true,
    "canvas": true
   },
   {
-   "name": "Amino acid metabolism: Arginine biosynthesis; Valine, leucine and isoleucine biosynthesis; +9 more",
-   "file": "Amino_acid_metabolism_Arginine_biosynthesis_Valine_le_a64606.json",
-   "path": "iEC1372_W3110/Amino_acid_metabolism_Arginine_biosynthesis_Valine_le_a64606.json",
+   "name": "Energy metabolism: Nitrogen; Other energy",
+   "file": "Energy_metabolism_Nitrogen_Other_energy.json",
+   "path": "iEC1372_W3110/Energy_metabolism_Nitrogen_Other_energy.json",
    "reactions": 120,
-   "nodes": 870,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Amino acid metabolism: Phenylalanine; Phenylalanine, tyrosine and tryptophan biosynthesis; +3 more",
-   "file": "Amino_acid_metabolism_Phenylalanine_Phenylalanine_tyr_99962e.json",
-   "path": "iEC1372_W3110/Amino_acid_metabolism_Phenylalanine_Phenylalanine_tyr_99962e.json",
-   "reactions": 120,
-   "nodes": 863,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Cofactor and vitamin metabolism: Porphyrin; Ubiquinone and other terpenoid-quinone biosynthesis; +4 more",
-   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
-   "path": "iEC1372_W3110/Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
-   "reactions": 120,
-   "nodes": 861,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Energy metabolism: Nitrogen",
-   "file": "Energy_metabolism_Nitrogen.json",
-   "path": "iEC1372_W3110/Energy_metabolism_Nitrogen.json",
-   "reactions": 120,
-   "nodes": 989,
+   "nodes": 840,
    "combined": false,
    "canvas": false
   },
@@ -52,16 +25,7 @@
    "file": "Transport_and_exchange_Acetate_transport.json",
    "path": "iEC1372_W3110/Transport_and_exchange_Acetate_transport.json",
    "reactions": 120,
-   "nodes": 689,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Aminopenicillanic acid transport; Dimethyl sulfide transport",
-   "file": "Transport_and_exchange_Aminopenicillanic_acid_transpo_4e7ce4.json",
-   "path": "iEC1372_W3110/Transport_and_exchange_Aminopenicillanic_acid_transpo_4e7ce4.json",
-   "reactions": 120,
-   "nodes": 704,
+   "nodes": 753,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +34,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc_Cr_5ef915.json",
    "path": "iEC1372_W3110/Transport_and_exchange_Extracellular_exchange_Zinc_Cr_5ef915.json",
    "reactions": 120,
-   "nodes": 550,
+   "nodes": 521,
    "combined": false,
    "canvas": false
   },
@@ -79,7 +43,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_nucleot_fad5d6.json",
    "path": "iEC1372_W3110/Transport_and_exchange_Extracellular_exchange_nucleot_fad5d6.json",
    "reactions": 120,
-   "nodes": 493,
+   "nodes": 480,
    "combined": false,
    "canvas": false
   },
@@ -93,11 +57,74 @@
    "canvas": false
   },
   {
+   "name": "Amino acid metabolism: Arginine biosynthesis; Lysine biosynthesis; Glutathione; Histidine; Tyrosine; +6 more",
+   "file": "Amino_acid_metabolism_Arginine_biosynthesis_Lysine_bi_85ae9f.json",
+   "path": "iEC1372_W3110/Amino_acid_metabolism_Arginine_biosynthesis_Lysine_bi_85ae9f.json",
+   "reactions": 119,
+   "nodes": 768,
+   "combined": false,
+   "canvas": false
+  },
+  {
    "name": "Amino acid metabolism: Glycine, serine and threonine; Cysteine and methionine; +1 more",
    "file": "Amino_acid_metabolism_Glycine_serine_and_threonine_Cy_ca4d2b.json",
    "path": "iEC1372_W3110/Amino_acid_metabolism_Glycine_serine_and_threonine_Cy_ca4d2b.json",
    "reactions": 119,
-   "nodes": 915,
+   "nodes": 857,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Cofactor and vitamin metabolism: Porphyrin; Ubiquinone and other terpenoid-quinone biosynthesis; +4 more",
+   "file": "Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
+   "path": "iEC1372_W3110/Cofactor_and_vitamin_metabolism_Porphyrin_Ubiquinone_a32b15.json",
+   "reactions": 119,
+   "nodes": 795,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Lipid metabolism: Glycerophospholipid; Glycerolipid",
+   "file": "Lipid_metabolism_Glycerophospholipid_Glycerolipid.json",
+   "path": "iEC1372_W3110/Lipid_metabolism_Glycerophospholipid_Glycerolipid.json",
+   "reactions": 119,
+   "nodes": 769,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Acyltransferase Lysophospholipase (Octadecenoate); Guanine dinucleotide synthase; +1 more",
+   "file": "Transport_and_exchange_Acyltransferase_Lysophospholip_29af99.json",
+   "path": "iEC1372_W3110/Transport_and_exchange_Acyltransferase_Lysophospholip_29af99.json",
+   "reactions": 119,
+   "nodes": 863,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Aminopenicillanic acid transport; Dimethyl sulfoxide",
+   "file": "Transport_and_exchange_Aminopenicillanic_acid_transpo_eb9091.json",
+   "path": "iEC1372_W3110/Transport_and_exchange_Aminopenicillanic_acid_transpo_eb9091.json",
+   "reactions": 119,
+   "nodes": 719,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Biomass and exchange; Iii Secretion",
+   "file": "Transport_and_exchange_Biomass_and_exchange_Iii_Secretion.json",
+   "path": "iEC1372_W3110/Transport_and_exchange_Biomass_and_exchange_Iii_Secretion.json",
+   "reactions": 119,
+   "nodes": 1103,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Amino acid metabolism: Phenylalanine; Phenylalanine, tyrosine and tryptophan biosynthesis; +3 more",
+   "file": "Amino_acid_metabolism_Phenylalanine_Phenylalanine_tyr_99962e.json",
+   "path": "iEC1372_W3110/Amino_acid_metabolism_Phenylalanine_Phenylalanine_tyr_99962e.json",
+   "reactions": 118,
+   "nodes": 763,
    "combined": false,
    "canvas": false
   },
@@ -106,7 +133,7 @@
    "file": "Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
    "path": "iEC1372_W3110/Carbohydrate_metabolism_Pentose_and_glucuronate_inter_0198aa.json",
    "reactions": 118,
-   "nodes": 871,
+   "nodes": 743,
    "combined": false,
    "canvas": false
   },
@@ -115,7 +142,16 @@
    "file": "Transport_and_exchange_Acyltransferase_Lysophospholip_312431.json",
    "path": "iEC1372_W3110/Transport_and_exchange_Acyltransferase_Lysophospholip_312431.json",
    "reactions": 118,
-   "nodes": 901,
+   "nodes": 841,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Amino sugar and nucleotide sugar; Propanoate; +5 more",
+   "file": "Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_e22dd6.json",
+   "path": "iEC1372_W3110/Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_e22dd6.json",
+   "reactions": 116,
+   "nodes": 711,
    "combined": false,
    "canvas": false
   },
@@ -124,43 +160,7 @@
    "file": "Carbohydrate_metabolism_Galactose_Fructose_and_mannos_4233da.json",
    "path": "iEC1372_W3110/Carbohydrate_metabolism_Galactose_Fructose_and_mannos_4233da.json",
    "reactions": 116,
-   "nodes": 972,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Nucleotide metabolism: Purine",
-   "file": "Nucleotide_metabolism_Purine.json",
-   "path": "iEC1372_W3110/Nucleotide_metabolism_Purine.json",
-   "reactions": 116,
-   "nodes": 1404,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Acyltransferase Lysophospholipase (Octadecenoate); Guanine dinucleotide synthase; +2 more",
-   "file": "Transport_and_exchange_Acyltransferase_Lysophospholip_3e54d6.json",
-   "path": "iEC1372_W3110/Transport_and_exchange_Acyltransferase_Lysophospholip_3e54d6.json",
-   "reactions": 116,
-   "nodes": 890,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Biomass and exchange; Iii Secretion",
-   "file": "Transport_and_exchange_Biomass_and_exchange_Iii_Secretion.json",
-   "path": "iEC1372_W3110/Transport_and_exchange_Biomass_and_exchange_Iii_Secretion.json",
-   "reactions": 116,
-   "nodes": 1054,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Carbohydrate metabolism: Amino sugar and nucleotide sugar; Propanoate; +5 more",
-   "file": "Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_e22dd6.json",
-   "path": "iEC1372_W3110/Carbohydrate_metabolism_Amino_sugar_and_nucleotide_su_e22dd6.json",
-   "reactions": 115,
-   "nodes": 832,
+   "nodes": 737,
    "combined": false,
    "canvas": false
   },
@@ -168,17 +168,17 @@
    "name": "Lipid metabolism: Core oligosaccharide lipid transport",
    "file": "Lipid_metabolism_Core_oligosaccharide_lipid_transport.json",
    "path": "iEC1372_W3110/Lipid_metabolism_Core_oligosaccharide_lipid_transport.json",
-   "reactions": 110,
-   "nodes": 897,
+   "reactions": 115,
+   "nodes": 868,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Lipid metabolism: Glycerophospholipid",
-   "file": "Lipid_metabolism_Glycerophospholipid.json",
-   "path": "iEC1372_W3110/Lipid_metabolism_Glycerophospholipid.json",
-   "reactions": 103,
-   "nodes": 675,
+   "name": "Nucleotide metabolism: Purine",
+   "file": "Nucleotide_metabolism_Purine.json",
+   "path": "iEC1372_W3110/Nucleotide_metabolism_Purine.json",
+   "reactions": 115,
+   "nodes": 779,
    "combined": false,
    "canvas": false
   },
@@ -186,8 +186,8 @@
    "name": "Lipid metabolism: Fatty acid biosynthesis; Fatty acid elongation",
    "file": "Lipid_metabolism_Fatty_acid_biosynthesis_Fatty_acid_e_4375a3.json",
    "path": "iEC1372_W3110/Lipid_metabolism_Fatty_acid_biosynthesis_Fatty_acid_e_4375a3.json",
-   "reactions": 102,
-   "nodes": 966,
+   "reactions": 105,
+   "nodes": 655,
    "combined": false,
    "canvas": false
   },
@@ -195,17 +195,26 @@
    "name": "Glycan metabolism",
    "file": "Glycan_metabolism.json",
    "path": "iEC1372_W3110/Glycan_metabolism.json",
-   "reactions": 97,
-   "nodes": 645,
+   "reactions": 92,
+   "nodes": 594,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Nucleotide metabolism: Pyrimidine; Ribonucleoside-triphosphate reductase",
-   "file": "Nucleotide_metabolism_Pyrimidine_Ribonucleoside-triph_a6058b.json",
-   "path": "iEC1372_W3110/Nucleotide_metabolism_Pyrimidine_Ribonucleoside-triph_a6058b.json",
-   "reactions": 96,
-   "nodes": 878,
+   "name": "Nucleotide metabolism: Pyrimidine",
+   "file": "Nucleotide_metabolism_Pyrimidine.json",
+   "path": "iEC1372_W3110/Nucleotide_metabolism_Pyrimidine.json",
+   "reactions": 83,
+   "nodes": 573,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Transport and exchange: Transport symport; Ornithine Putrescine; Glycolate; Ethanesulfonate transport; +2 more",
+   "file": "Transport_and_exchange_Transport_symport_Ornithine_Pu_638492.json",
+   "path": "iEC1372_W3110/Transport_and_exchange_Transport_symport_Ornithine_Pu_638492.json",
+   "reactions": 70,
+   "nodes": 465,
    "combined": false,
    "canvas": false
   },
@@ -214,34 +223,25 @@
    "file": "Cofactor_and_vitamin_metabolism_Biotin_Riboflavin_Thi_c2cc81.json",
    "path": "iEC1372_W3110/Cofactor_and_vitamin_metabolism_Biotin_Riboflavin_Thi_c2cc81.json",
    "reactions": 55,
-   "nodes": 359,
+   "nodes": 360,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Transport and exchange: Transport symport; Ornithine Putrescine; Hexanoate transport; +1 more",
-   "file": "Transport_and_exchange_Transport_symport_Ornithine_Pu_41233e.json",
-   "path": "iEC1372_W3110/Transport_and_exchange_Transport_symport_Ornithine_Pu_41233e.json",
-   "reactions": 55,
-   "nodes": 408,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Lipid metabolism: Fatty acid degradation; Glycerolipid",
-   "file": "Lipid_metabolism_Fatty_acid_degradation_Glycerolipid.json",
-   "path": "iEC1372_W3110/Lipid_metabolism_Fatty_acid_degradation_Glycerolipid.json",
-   "reactions": 50,
-   "nodes": 352,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Energy metabolism: Sulfur; Other energy",
-   "file": "Energy_metabolism_Sulfur_Other_energy.json",
-   "path": "iEC1372_W3110/Energy_metabolism_Sulfur_Other_energy.json",
+   "name": "Lipid metabolism: Fatty acid degradation",
+   "file": "Lipid_metabolism_Fatty_acid_degradation.json",
+   "path": "iEC1372_W3110/Lipid_metabolism_Fatty_acid_degradation.json",
    "reactions": 26,
-   "nodes": 196,
+   "nodes": 180,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Energy metabolism: Sulfur",
+   "file": "Energy_metabolism_Sulfur.json",
+   "path": "iEC1372_W3110/Energy_metabolism_Sulfur.json",
+   "reactions": 25,
+   "nodes": 161,
    "combined": false,
    "canvas": false
   },
@@ -250,7 +250,7 @@
    "file": "Carbohydrate_metabolism_Butanoate_D-galactose_transpo_79d403.json",
    "path": "iEC1372_W3110/Carbohydrate_metabolism_Butanoate_D-galactose_transpo_79d403.json",
    "reactions": 21,
-   "nodes": 140,
+   "nodes": 132,
    "combined": false,
    "canvas": false
   },
@@ -267,17 +267,17 @@
    "name": "Terpenoid and polyketide metabolism",
    "file": "Terpenoid_and_polyketide_metabolism.json",
    "path": "iEC1372_W3110/Terpenoid_and_polyketide_metabolism.json",
-   "reactions": 8,
-   "nodes": 47,
+   "reactions": 12,
+   "nodes": 76,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: beta-Alanine",
-   "file": "Amino_acid_metabolism_beta-Alanine.json",
-   "path": "iEC1372_W3110/Amino_acid_metabolism_beta-Alanine.json",
-   "reactions": 6,
-   "nodes": 41,
+   "name": "Amino acid metabolism: Other amino acid",
+   "file": "Amino_acid_metabolism_Other_amino_acid.json",
+   "path": "iEC1372_W3110/Amino_acid_metabolism_Other_amino_acid.json",
+   "reactions": 5,
+   "nodes": 34,
    "combined": false,
    "canvas": false
   }

@@ -7,7 +7,7 @@
    "file": "e_coli_core_Canvas.json",
    "path": "e_coli_core/e_coli_core_Canvas.json",
    "reactions": 95,
-   "nodes": 572,
+   "nodes": 586,
    "combined": true,
    "canvas": true
   },
@@ -16,7 +16,7 @@
    "file": "Carbohydrate_metabolism.json",
    "path": "e_coli_core/Carbohydrate_metabolism.json",
    "reactions": 46,
-   "nodes": 337,
+   "nodes": 336,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +25,7 @@
    "file": "Transport_and_exchange.json",
    "path": "e_coli_core/Transport_and_exchange.json",
    "reactions": 43,
-   "nodes": 201,
+   "nodes": 229,
    "combined": false,
    "canvas": false
   },
@@ -34,7 +34,7 @@
    "file": "Energy_metabolism.json",
    "path": "e_coli_core/Energy_metabolism.json",
    "reactions": 6,
-   "nodes": 33,
+   "nodes": 41,
    "combined": false,
    "canvas": false
   }

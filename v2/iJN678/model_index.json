@@ -7,16 +7,16 @@
    "file": "iJN678_Canvas.json",
    "path": "iJN678/iJN678_Canvas.json",
    "reactions": 863,
-   "nodes": 6437,
+   "nodes": 6086,
    "combined": true,
    "canvas": true
   },
   {
-   "name": "Amino acid metabolism: Arginine and proline; Phenylalanine tyrosine and tryptophan biosynthesis; +5 more",
-   "file": "Amino_acid_metabolism_Arginine_and_proline_Phenylalan_49a2dd.json",
-   "path": "iJN678/Amino_acid_metabolism_Arginine_and_proline_Phenylalan_49a2dd.json",
-   "reactions": 120,
-   "nodes": 907,
+   "name": "Amino acid metabolism: Arginine and proline; Phenylalanine tyrosine and tryptophan biosynthesis; +4 more",
+   "file": "Amino_acid_metabolism_Arginine_and_proline_Phenylalan_2aa8d3.json",
+   "path": "iJN678/Amino_acid_metabolism_Arginine_and_proline_Phenylalan_2aa8d3.json",
+   "reactions": 118,
+   "nodes": 828,
    "combined": false,
    "canvas": false
   },
@@ -25,7 +25,7 @@
    "file": "Lipid_metabolism_Fatty_acid_biosynthesis_Sterol_biosy_424e41.json",
    "path": "iJN678/Lipid_metabolism_Fatty_acid_biosynthesis_Sterol_biosy_424e41.json",
    "reactions": 117,
-   "nodes": 903,
+   "nodes": 734,
    "combined": false,
    "canvas": false
   },
@@ -34,16 +34,16 @@
    "file": "Transport_and_exchange_Transport_Other_transport_and_deaf7b.json",
    "path": "iJN678/Transport_and_exchange_Transport_Other_transport_and_deaf7b.json",
    "reactions": 117,
-   "nodes": 831,
+   "nodes": 654,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Carbohydrate metabolism",
-   "file": "Carbohydrate_metabolism.json",
-   "path": "iJN678/Carbohydrate_metabolism.json",
-   "reactions": 116,
-   "nodes": 1266,
+   "name": "Carbohydrate metabolism: Glycolysis/Gluconeogenesis; Pentose phosphate pathway; +5 more",
+   "file": "Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Pe_8dbcf2.json",
+   "path": "iJN678/Carbohydrate_metabolism_Glycolysis_Gluconeogenesis_Pe_8dbcf2.json",
+   "reactions": 115,
+   "nodes": 776,
    "combined": false,
    "canvas": false
   },
@@ -51,8 +51,8 @@
    "name": "Cofactor and vitamin metabolism",
    "file": "Cofactor_and_vitamin_metabolism.json",
    "path": "iJN678/Cofactor_and_vitamin_metabolism.json",
-   "reactions": 115,
-   "nodes": 795,
+   "reactions": 111,
+   "nodes": 774,
    "combined": false,
    "canvas": false
   },
@@ -61,7 +61,7 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Biomass_09fe83.json",
    "path": "iJN678/Transport_and_exchange_Extracellular_exchange_Biomass_09fe83.json",
    "reactions": 80,
-   "nodes": 747,
+   "nodes": 933,
    "combined": false,
    "canvas": false
   },
@@ -70,7 +70,7 @@
    "file": "Nucleotide_metabolism.json",
    "path": "iJN678/Nucleotide_metabolism.json",
    "reactions": 52,
-   "nodes": 426,
+   "nodes": 374,
    "combined": false,
    "canvas": false
   },
@@ -78,17 +78,17 @@
    "name": "Energy metabolism",
    "file": "Energy_metabolism.json",
    "path": "iJN678/Energy_metabolism.json",
-   "reactions": 45,
-   "nodes": 264,
+   "reactions": 41,
+   "nodes": 310,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Amino acid metabolism: Urea cycle and metabolism of amino groups; Lysine; Reductase",
-   "file": "Amino_acid_metabolism_Urea_cycle_and_metabolism_of_am_494280.json",
-   "path": "iJN678/Amino_acid_metabolism_Urea_cycle_and_metabolism_of_am_494280.json",
-   "reactions": 28,
-   "nodes": 202,
+   "name": "Amino acid metabolism: Lysine; Urea cycle and metabolism of amino groups; Reductase; Glutamate",
+   "file": "Amino_acid_metabolism_Lysine_Urea_cycle_and_metabolis_a59ded.json",
+   "path": "iJN678/Amino_acid_metabolism_Lysine_Urea_cycle_and_metabolis_a59ded.json",
+   "reactions": 31,
+   "nodes": 216,
    "combined": false,
    "canvas": false
   },
@@ -115,7 +115,7 @@
    "file": "Glycan_metabolism.json",
    "path": "iJN678/Glycan_metabolism.json",
    "reactions": 14,
-   "nodes": 100,
+   "nodes": 90,
    "combined": false,
    "canvas": false
   },
@@ -125,6 +125,15 @@
    "path": "iJN678/Other_metabolism.json",
    "reactions": 10,
    "nodes": 69,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Carbohydrate metabolism: Fructose and mannose",
+   "file": "Carbohydrate_metabolism_Fructose_and_mannose.json",
+   "path": "iJN678/Carbohydrate_metabolism_Fructose_and_mannose.json",
+   "reactions": 8,
+   "nodes": 42,
    "combined": false,
    "canvas": false
   }

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-318.5 -195.1 3176.4 3294.8" width="3176" height="3295">
-<rect x="-318.5" y="-195.1" width="3176.4" height="3294.8" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-313.1 -207.5 3167.7 3307.7" width="3168" height="3308">
+<rect x="-313.1" y="-207.5" width="3167.7" height="3307.7" fill="#ffffff"/>
 <g stroke-linecap="round" fill="none">
 <line x1="160.0" y1="100.0" x2="160.0" y2="145.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="160.0" y1="145.0" x2="160.0" y2="175.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -67,8 +67,7 @@
 <line x1="980.0" y1="575.0" x2="980.0" y2="605.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1285.0" y1="545.0" x2="1285.0" y2="575.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1285.0" y1="575.0" x2="1285.0" y2="605.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1260.0" y1="500.0" x2="1285.0" y2="500.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="1285.0" y1="500.0" x2="1285.0" y2="545.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="1260.0" y1="500.0" x2="1285.0" y2="545.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="500.0" x2="1540.0" y2="545.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="545.0" x2="1540.0" y2="575.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="1540.0" y1="575.0" x2="1540.0" y2="605.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -248,8 +247,7 @@
 <line x1="140.0" y1="1975.0" x2="140.0" y2="2005.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="445.0" y1="1945.0" x2="445.0" y2="1975.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="445.0" y1="1975.0" x2="445.0" y2="2005.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="420.0" y1="1900.0" x2="445.0" y2="1900.0" stroke="#2f3b47" stroke-width="6.0"/>
-<line x1="445.0" y1="1900.0" x2="445.0" y2="1945.0" stroke="#2f3b47" stroke-width="6.0"/>
+<line x1="420.0" y1="1900.0" x2="445.0" y2="1945.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1900.0" x2="700.0" y2="1945.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1945.0" x2="700.0" y2="1975.0" stroke="#2f3b47" stroke-width="6.0"/>
 <line x1="700.0" y1="1975.0" x2="700.0" y2="2005.0" stroke="#2f3b47" stroke-width="6.0"/>
@@ -847,8 +845,6 @@
 <circle cx="1260.0" cy="2775.0" r="11.0" fill="#3a7bd5"/>
 <circle cx="1260.0" cy="2745.0" r="6.0" fill="#7f8c99"/>
 <circle cx="1260.0" cy="2805.0" r="6.0" fill="#7f8c99"/>
-<circle cx="1285.0" cy="500.0" r="6.0" fill="#7f8c99"/>
-<circle cx="445.0" cy="1900.0" r="6.0" fill="#7f8c99"/>
 </g>
 <g font-family="Helvetica,Arial,sans-serif">
 <text x="194.7" y="100.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">12ppd-R</text>
@@ -893,12 +889,12 @@
 <text x="474.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">crn-D</text>
 <text x="754.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">crn</text>
 <text x="454.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">csn</text>
-<text x="327.9" y="1900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">cys-D</text>
+<text x="454.7" y="1900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">cys-D</text>
 <text x="734.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dha</text>
 <text x="1034.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dms</text>
 <text x="1314.7" y="1500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">dmso</text>
 <text x="1014.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">EtOH</text>
-<text x="1190.9" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">F6P</text>
+<text x="1294.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">F6P</text>
 <text x="734.7" y="1900.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">fald</text>
 <text x="1574.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">fru</text>
 <text x="1854.7" y="500.0" font-size="19.8" fill="#1c252e" dominant-baseline="middle">fuc-L</text>
@@ -1001,7 +997,7 @@
 <text x="457.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_gal_bD_e</text>
 <text x="737.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_gal_e</text>
 <text x="1017.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_gam6p_e</text>
-<text x="1049.9" y="625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glc__D_e</text>
+<text x="1052.6" y="625.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glc__D_e</text>
 <text x="1577.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glcn_e</text>
 <text x="1857.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glcr_e</text>
 <text x="2147.8" y="775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glcur1p_e</text>
@@ -1051,8 +1047,8 @@
 <text x="1897.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_akg_e</text>
 <text x="2177.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_arg__L_e</text>
 <text x="2457.8" y="1775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_asn__L_e</text>
-<text x="-38.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cgly_e</text>
-<text x="249.0" y="1960.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cys__D_e</text>
+<text x="-32.9" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cgly_e</text>
+<text x="246.0" y="1960.7" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_cys__D_e</text>
 <text x="737.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_fald_e</text>
 <text x="1017.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_gln__L_e</text>
 <text x="1297.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_glu__L_e</text>
@@ -1061,7 +1057,7 @@
 <text x="2137.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_hom__L_e</text>
 <text x="2417.8" y="1975.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ile__L_e</text>
 <text x="177.8" y="2175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_indole_e</text>
-<text x="209.9" y="2025.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_leu__L_e</text>
+<text x="215.6" y="2025.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_leu__L_e</text>
 <text x="737.8" y="2175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_lys__L_e</text>
 <text x="1017.8" y="2175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_met__L_e</text>
 <text x="1347.8" y="2175.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_metsox_R__L_e</text>
@@ -1091,7 +1087,7 @@
 <text x="737.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_3ump_e</text>
 <text x="1017.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_ade_e</text>
 <text x="1297.8" y="2775.0" font-size="27.0" fill="#2b5fa8" dominant-baseline="middle">EX_adn_e</text>
-<text x="-142.0" y="15.8" font-size="54.9" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (sugars and organic acids)</text>
-<text x="-142.0" y="2908.2" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
+<text x="-135.9" y="9.8" font-size="64.2" fill="#a83a6e" dominant-baseline="middle">Transport and exchange: Extracellular exchange (sugars and organic acids)</text>
+<text x="-135.9" y="2908.0" font-size="24.0" fill="#a83a6e" dominant-baseline="middle">Created by Tianyu Wu (GitHub: forxhunter)</text>
 </g>
 </svg>

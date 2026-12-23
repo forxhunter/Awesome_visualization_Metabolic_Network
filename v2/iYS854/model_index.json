@@ -7,7 +7,7 @@
    "file": "iYS854_Canvas.json",
    "path": "iYS854/iYS854_Canvas.json",
    "reactions": 1455,
-   "nodes": 9709,
+   "nodes": 9684,
    "combined": true,
    "canvas": true
   },
@@ -21,11 +21,20 @@
    "canvas": false
   },
   {
+   "name": "Transport and exchange: Transport (Transport transport mechanism); Biomass and exchange",
+   "file": "Transport_and_exchange_Transport_Transport_transport_2b5997.json",
+   "path": "iYS854/Transport_and_exchange_Transport_Transport_transport_2b5997.json",
+   "reactions": 120,
+   "nodes": 729,
+   "combined": false,
+   "canvas": false
+  },
+  {
    "name": "Amino acid metabolism: Amino Acid (L-Tyrosine; Tryptophan; +3)",
    "file": "Amino_acid_metabolism_Amino_Acid_L-Tyrosine_Tryptophan_3.json",
    "path": "iYS854/Amino_acid_metabolism_Amino_Acid_L-Tyrosine_Tryptophan_3.json",
    "reactions": 119,
-   "nodes": 835,
+   "nodes": 824,
    "combined": false,
    "canvas": false
   },
@@ -34,7 +43,7 @@
    "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5f4616.json",
    "path": "iYS854/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5f4616.json",
    "reactions": 119,
-   "nodes": 856,
+   "nodes": 836,
    "combined": false,
    "canvas": false
   },
@@ -43,7 +52,7 @@
    "file": "Lipid_metabolism_Lipid_Methyl_Oxidoreductase_2.json",
    "path": "iYS854/Lipid_metabolism_Lipid_Methyl_Oxidoreductase_2.json",
    "reactions": 118,
-   "nodes": 710,
+   "nodes": 708,
    "combined": false,
    "canvas": false
   },
@@ -52,7 +61,16 @@
    "file": "Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "path": "iYS854/Transport_and_exchange_Extracellular_exchange_Zinc.json",
    "reactions": 117,
-   "nodes": 477,
+   "nodes": 468,
+   "combined": false,
+   "canvas": false
+  },
+  {
+   "name": "Nucleotide metabolism",
+   "file": "Nucleotide_metabolism.json",
+   "path": "iYS854/Nucleotide_metabolism.json",
+   "reactions": 114,
+   "nodes": 842,
    "combined": false,
    "canvas": false
   },
@@ -61,16 +79,7 @@
    "file": "Amino_acid_metabolism_Amino_Acid_L-Threonine_Ornithine_2.json",
    "path": "iYS854/Amino_acid_metabolism_Amino_Acid_L-Threonine_Ornithine_2.json",
    "reactions": 113,
-   "nodes": 877,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport (inorganic ions / amino acids and peptides); Biomass and exchange",
-   "file": "Transport_and_exchange_Transport_inorganic_ions_amino_c812f2.json",
-   "path": "iYS854/Transport_and_exchange_Transport_inorganic_ions_amino_c812f2.json",
-   "reactions": 113,
-   "nodes": 724,
+   "nodes": 819,
    "combined": false,
    "canvas": false
   },
@@ -79,16 +88,16 @@
    "file": "Carbohydrate_metabolism_Carbohydrate_Carbohydrates_an_91fe60.json",
    "path": "iYS854/Carbohydrate_metabolism_Carbohydrate_Carbohydrates_an_91fe60.json",
    "reactions": 110,
-   "nodes": 794,
+   "nodes": 736,
    "combined": false,
    "canvas": false
   },
   {
-   "name": "Nucleotide metabolism: Nucleotide (Transport symport; ITP C10H11N4O14P3)",
-   "file": "Nucleotide_metabolism_Nucleotide_Transport_symport_IT_21a817.json",
-   "path": "iYS854/Nucleotide_metabolism_Nucleotide_Transport_symport_IT_21a817.json",
-   "reactions": 109,
-   "nodes": 1126,
+   "name": "Transport and exchange: Transport (inorganic ions / amino acids and peptides); +2 more",
+   "file": "Transport_and_exchange_Transport_inorganic_ions_amino_20acbb.json",
+   "path": "iYS854/Transport_and_exchange_Transport_inorganic_ions_amino_20acbb.json",
+   "reactions": 92,
+   "nodes": 1038,
    "combined": false,
    "canvas": false
   },
@@ -97,7 +106,7 @@
    "file": "Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5bc626.json",
    "path": "iYS854/Cofactor_and_vitamin_metabolism_Cofactor_and_Prosthet_5bc626.json",
    "reactions": 90,
-   "nodes": 705,
+   "nodes": 663,
    "combined": false,
    "canvas": false
   },
@@ -106,16 +115,7 @@
    "file": "Glycan_metabolism.json",
    "path": "iYS854/Glycan_metabolism.json",
    "reactions": 88,
-   "nodes": 671,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Transport and exchange: Transport (Transport transport mechanism); Biomass and maintenance functions; +1 more",
-   "file": "Transport_and_exchange_Transport_Transport_transport_ce0db1.json",
-   "path": "iYS854/Transport_and_exchange_Transport_Transport_transport_ce0db1.json",
-   "reactions": 88,
-   "nodes": 780,
+   "nodes": 641,
    "combined": false,
    "canvas": false
   },
@@ -124,7 +124,7 @@
    "file": "Carbohydrate_metabolism_Energy_Production_and_Conversion.json",
    "path": "iYS854/Carbohydrate_metabolism_Energy_Production_and_Conversion.json",
    "reactions": 86,
-   "nodes": 717,
+   "nodes": 630,
    "combined": false,
    "canvas": false
   },
@@ -133,16 +133,7 @@
    "file": "Lipid_metabolism_Lipid_Acyl-carrier-protein_Glycerol_2.json",
    "path": "iYS854/Lipid_metabolism_Lipid_Acyl-carrier-protein_Glycerol_2.json",
    "reactions": 49,
-   "nodes": 355,
-   "combined": false,
-   "canvas": false
-  },
-  {
-   "name": "Nucleotide metabolism: Nucleotide (Phosphoribosylaminoimidazole carboxylase)",
-   "file": "Nucleotide_metabolism_Nucleotide_Phosphoribosylaminoi_9e4351.json",
-   "path": "iYS854/Nucleotide_metabolism_Nucleotide_Phosphoribosylaminoi_9e4351.json",
-   "reactions": 16,
-   "nodes": 123,
+   "nodes": 335,
    "combined": false,
    "canvas": false
   }

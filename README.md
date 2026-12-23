@@ -1,8 +1,8 @@
 # Escher Maps for BiGG Models
 
 Automatically generated, Escher-compatible metabolic maps for all 108 models in the
-[BiGG Models database](http://bigg.ucsd.edu/): **2,763 pathway maps, plus every model drawn whole
-on one canvas** — 251,405 of BiGG's 251,424 reactions, as Escher JSON and as SVG. This is v2, the
+[BiGG Models database](http://bigg.ucsd.edu/): **2,759 pathway maps, plus every model drawn whole
+on one canvas** — 251,422 of BiGG's 251,424 reactions, as Escher JSON and as SVG. This is v2, the
 current generation, in [`v2/`](v2/), and it is what the repository's default index lists. The
 previous generation, v1, is still here unchanged; see [v1](#v1-the-previous-generation) below.
 
@@ -13,8 +13,8 @@ from its SBML with the same pipeline. The BiGG figures above do not include it.
 
 Every map in this repository was produced by **MetaCarto**, a layout engine that draws a
 metabolic network the way a curator would rather than the way a force-directed algorithm does.
-The code is open at [forxhunter/MetaCarto](https://github.com/forxhunter/MetaCarto) (release
-[v2.0.0](https://github.com/forxhunter/MetaCarto/releases/tag/v2.0.0)), and the method is described in a
+The code is open at [forxhunter/MetaCarto](https://github.com/forxhunter/MetaCarto) (these maps
+were drawn at commit [`70b39c4`](https://github.com/forxhunter/MetaCarto/commit/70b39c4)), and the method is described in a
 [bioRxiv preprint](https://doi.org/10.64898/2026.09.19.752882).
 
 **[→ Open the maps in the Escher viewer](https://forxhunter.github.io/escher/)** — it opens on
@@ -26,8 +26,8 @@ e_coli_core's canvas, and *Map ▸ Load map from library…* browses the whole c
 
 Every model comes as a single canvas as well as its pathway maps. Each pathway keeps the drawing
 it has on its own map; the pathways are packed by the shape their ink actually covers — related
-pathways together, each KEGG superclass one captioned region. Nothing overlaps, and no text sits
-on a node, an edge or other text. Both canvases below are the published SVG files; open one and
+pathways together, each KEGG superclass one captioned region. No two pathways overlap, and no text
+sits on a node, an edge or other text. Both canvases below are the published SVG files; open one and
 zoom in.
 
 **e_coli_core** — 95 reactions: carbohydrate metabolism (glycolysis, the TCA cycle with
@@ -142,6 +142,10 @@ Each map's header also records which pathway every reaction belongs to (`pathway
 canvas which caption belongs to which region (`regions`), so a program can select or colour a
 pathway without parsing captions. Escher ignores both fields.
 
+The labels are placed for the viewer linked above, which shows a metabolite's short name. Escher as
+distributed shows its full identifier and sets text differently, so there some labels will touch.
+For maps whose text is also clear in stock Escher, draw the model with MetaCarto's `--stock-labels`.
+
 ---
 
 ## Repository structure
@@ -195,7 +199,7 @@ always produces the same map.
 4. **Layered drawing.** A Sugiyama layering with Brandes–Köpf coordinate assignment gives the
    vertical flow and the straight pathway backbones. Edges are routed orthogonally.
 
-5. **Nothing drawn on anything else.** Text never touches a node, an edge or other text.
+5. **Things kept clear of each other.** Text never touches a node, an edge or other text.
    Reactions joining the same two metabolites get lanes of their own; edges of unrelated
    reactions that would share a line are nudged onto tracks of their own.
 
@@ -211,35 +215,32 @@ curated maps draw them.
 
 ## Quality
 
-Measured over every map in v2 — all 108 models, not a sample:
+Measured over every v2 map of the 108 BiGG models, not a sample:
 
 | | v2 |
 |---|---|
-| reactions drawn | 251,405 of 251,424 (99.99%), none twice |
-| text on a node, an edge or other text | 0, in every map and canvas |
+| reactions drawn | 251,422 of 251,424, none twice |
+| text on a node, an edge or other text, in the viewer above | 0, in every map and canvas |
 | pathways overlapping on a canvas | 0 |
-| segments axis-aligned, median map | 0.985; 2,742 of 2,763 maps at 0.90 or above |
-| crossings per edge, median map | 0.068 (90th percentile 0.41) |
-| local density (`hairball_index`), median map | 2.98 (target 3.0) |
-| blank share of a canvas, median (worst) | 0.23 (0.31) |
-| TCA cycle drawn as a complete ring | 98 of 108 models |
-| edges through an unrelated metabolite | 37 per 1,000 reactions |
+| segments axis-aligned, median map | 0.968; 2,473 of 2,759 maps at 0.90 or above |
+| crossings per edge, median map | 0.032 (90th percentile 0.11) |
+| local density (`hairball_index`), median map | 2.80 (target 3.0) |
+| blank share of a canvas, median (worst) | 0.22 (0.30) |
+| TCA cycle drawn as a complete ring | 99 of 108 models; the other nine lack a step of it |
+| edges through an unrelated metabolite | 13 per 1,000 reactions |
 
 Separately from how tidy a map is, there is the question of whether it draws the *right*
 connection. Each reaction is reduced to one substrate/product pair, and that choice can be
-checked against the pair KEGG's curators drew for the same reaction: agreement is **95.1%** on
-iJO1366 (673 reactions with a KEGG reaction id and a KEGG drawing), **96.1%** on iMM904 and
-**94.7%** on iYO844. These were measured on v1; v2 picks the same pair for every reaction whose
-compounds have formulas, apart from the few where it now recognises ammonia, zinc or hydroxide
-as currency, and the steps of the TCA, urea and methionine cycles, which take the ring's own pair:
-citrate synthase is drawn oxaloacetate → citrate, as KEGG's TCA map draws it.
+checked against the pair KEGG's curators drew for the same reaction. Over the 108 models the median
+agreement is **97.5%**, and the lowest is 91.2%.
 
 These are automatic layouts, and they are not uniformly perfect:
 
-- 19 reactions in the whole collection have no drawable primary pair and are omitted.
-- Large merged pages still cross themselves: one page in ten has more than 0.4 crossings per edge.
-- Nearly four reactions in a hundred still run through a metabolite of an unrelated reaction,
-  mostly a long route passing a cofactor stub on its way.
+- 2 reactions in the whole collection have no drawable primary pair and are omitted.
+- Large merged pages still cross themselves: one page in ten has more than 0.1 crossings per edge.
+- In 462 places a line runs across a metabolite of an unrelated reaction, and in 559 two unrelated
+  reactions share a stretch of line. 1,989 of the 2,759 maps have no such contact of any kind.
+- The crowded transport pages are the weakest; iCHOv1's mitochondrial transport is the worst of them.
 
 Corrections and improved layouts are welcome — open an issue or a pull request.
 
@@ -256,10 +257,10 @@ What v2 changes:
 
 | | v1 (top level) | v2 (`v2/`) |
 |---|---|---|
-| pathway maps | 2,623 | 2,763 |
-| reactions drawn | 240,398 of 251,424 (95.6%) | 251,405 of 251,424 (99.99%) |
+| pathway maps | 2,623 | 2,759 |
+| reactions drawn | 240,398 of 251,424 (95.6%) | 251,422 of 251,424 |
 | whole-model canvas | none | one per model (108) |
-| text on a node, an edge or other text | not guaranteed | none, in any map |
+| text on a node, an edge or other text | not guaranteed | none, in the viewer above |
 | pathway membership | — | every map records which pathway each reaction belongs to |
 
 v1 left out most reactions of the few models that carry no chemical formulas in BiGG —
